@@ -69,6 +69,7 @@ import SegmentedControl from './SegmentedControl';
 import SelectList from './SelectList';
 import SheetMobile from './SheetMobile';
 import SideNavigation from './SideNavigation';
+import Skeleton from './Skeleton';
 import Spinner from './Spinner';
 import Status from './Status';
 import Sticky from './Sticky';
@@ -167,6 +168,7 @@ export {
   SelectList,
   SheetMobile,
   SideNavigation,
+  Skeleton,
   Spinner,
   Status,
   Sticky,
