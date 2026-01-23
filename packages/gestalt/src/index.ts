@@ -58,6 +58,7 @@ import PageHeader from './PageHeader';
 import Pog from './Pog';
 import Popover from './Popover';
 import PopoverMessage from './PopoverMessage';
+import ProgressBar from './ProgressBar';
 import Pulsar from './Pulsar';
 import RadioGroup from './RadioGroup';
 import ScrollBoundaryContainer from './ScrollBoundaryContainer';
@@ -156,6 +157,7 @@ export {
   Pog,
   Popover,
   PopoverMessage,
+  ProgressBar,
   Pulsar,
   RadioGroup,
   ScrollBoundaryContainer,

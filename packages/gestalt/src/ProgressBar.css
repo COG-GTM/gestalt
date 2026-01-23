@@ -1,0 +1,54 @@
+.progressBar {
+  composes: block from "./Layout.css";
+  border-radius: var(--rounding-400);
+  overflow: hidden;
+  width: 100%;
+}
+
+.track {
+  composes: block from "./Layout.css";
+  background-color: var(--sema-color-background-neutral-secondary);
+  border-radius: var(--rounding-400);
+  overflow: hidden;
+  width: 100%;
+}
+
+.fill {
+  composes: block from "./Layout.css";
+  border-radius: var(--rounding-400);
+  transition: width 0.3s ease-in-out;
+}
+
+/* Size variants */
+.sm {
+  height: 4px;
+}
+
+.md {
+  height: 8px;
+}
+
+.lg {
+  height: 12px;
+}
+
+/* Color variants */
+.info {
+  background-color: var(--sema-color-background-info-strong);
+}
+
+.success {
+  background-color: var(--sema-color-background-success-strong);
+}
+
+.warning {
+  background-color: var(--sema-color-background-warning-strong);
+}
+
+.error {
+  background-color: var(--sema-color-background-error-strong);
+}
+
+.neutral {
+  background-color: var(--sema-color-background-neutral-strong);
+}
