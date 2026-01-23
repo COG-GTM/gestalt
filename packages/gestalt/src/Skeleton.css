@@ -1,0 +1,68 @@
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  composes: borderBox from "./Layout.css";
+  composes: block from "./Layout.css";
+}
+
+.animated {
+  animation: shimmer 1.5s infinite linear;
+  background: linear-gradient(
+    90deg,
+    var(--color-background-skeleton-default) 25%,
+    var(--color-background-skeleton-highlight) 50%,
+    var(--color-background-skeleton-default) 75%
+  );
+  background-size: 200% 100%;
+}
+
+.static {
+  background-color: var(--color-background-skeleton-default);
+}
+
+.animatedVR {
+  animation: shimmer 1.5s infinite linear;
+  background: linear-gradient(
+    90deg,
+    var(--sema-color-background-wash-light) 25%,
+    var(--sema-color-background-default) 50%,
+    var(--sema-color-background-wash-light) 75%
+  );
+  background-size: 200% 100%;
+}
+
+.staticVR {
+  background-color: var(--sema-color-background-wash-light);
+}
+
+.text {
+  border-radius: var(--rounding-100);
+}
+
+.textVR {
+  border-radius: var(--sema-rounding-100);
+}
+
+.circle {
+  border-radius: var(--rounding-circle);
+}
+
+.circleVR {
+  border-radius: var(--sema-rounding-circle);
+}
+
+.rectangle {
+  border-radius: var(--rounding-200);
+}
+
+.rectangleVR {
+  border-radius: var(--sema-rounding-200);
+}
