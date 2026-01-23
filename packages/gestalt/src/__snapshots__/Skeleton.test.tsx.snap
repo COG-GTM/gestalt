@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Skeleton renders with default props 1`] = `
+<div
+  aria-busy="true"
+  aria-label="Loading"
+  className="skeleton text animated"
+  role="progressbar"
+  style={
+    Object {
+      "height": "16px",
+      "width": "100%",
+    }
+  }
+/>
+`;
