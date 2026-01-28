@@ -195,8 +195,7 @@ const rule: ESLintRule = {
                 .replace(/^,/, '') // remove starting commas
                 .replace(/,$/, '') // remove trailing commas
                 .replace(/[,]/g, ', ') // add back space after commas
-                .replace(/[:]/g, ': ') ?? // add back space after colons
-              ''
+                .replace(/[:]/g, ': ') ?? '' // add back space after colons
             } } }}`;
 
       const reconstructedBoxProps = `${newPropsToAddToBox} ${dangerouslySetInlineStyle ?? ''}`;

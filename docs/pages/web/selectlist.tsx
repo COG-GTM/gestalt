@@ -25,7 +25,7 @@ import main from '../../examples/selectlist/main';
 import size from '../../examples/selectlist/size';
 
 const DOC_NAMES = ['SelectList', 'SelectListOption', 'SelectListGroup'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function DocsPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

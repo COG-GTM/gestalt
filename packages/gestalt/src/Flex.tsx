@@ -198,8 +198,9 @@ const FlexWithForwardRef = forwardRef<HTMLDivElement, Props>(
 );
 
 // Define the type for FlexWithForwardRef to include the subcomponent, otherwise typescript does not recognize Flex.Item
-interface FlexWithSubComponents
-  extends ForwardRefExoticComponent<Props & React.RefAttributes<HTMLDivElement>> {
+interface FlexWithSubComponents extends ForwardRefExoticComponent<
+  Props & React.RefAttributes<HTMLDivElement>
+> {
   Item: typeof FlexItem;
 }
 

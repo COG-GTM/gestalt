@@ -25,7 +25,7 @@ import textOnlyHeader from '../../examples/sheetmobile/textOnlyHeader';
 import withPrimaryActionHeader from '../../examples/sheetmobile/withPrimaryActionHeader';
 
 const DOC_NAMES = ['SheetMobile', 'DismissingElement'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function SheetMobilePage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

@@ -44,7 +44,7 @@ const DOC_NAMES = [
   'TableRowExpandable',
   'TableRowDrawer',
 ] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function DocsPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

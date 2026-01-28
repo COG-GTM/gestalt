@@ -187,8 +187,8 @@ const TextFieldWithForwardRef = forwardRef<HTMLInputElement, Props>(function Tex
               accessibilityChecked={!isCurrentlyPasswordType}
               accessibilityLabel={
                 isCurrentlyPasswordType
-                  ? accessibilityShowPasswordLabel ?? ''
-                  : accessibilityHidePasswordLabel ?? ''
+                  ? (accessibilityShowPasswordLabel ?? '')
+                  : (accessibilityHidePasswordLabel ?? '')
               }
               icon={isCurrentlyPasswordType ? 'eye' : 'eye-hide'}
               onClick={() => {
@@ -198,8 +198,8 @@ const TextFieldWithForwardRef = forwardRef<HTMLInputElement, Props>(function Tex
               size={size}
               tooltipText={
                 isCurrentlyPasswordType
-                  ? accessibilityShowPasswordLabel ?? ''
-                  : accessibilityHidePasswordLabel ?? ''
+                  ? (accessibilityShowPasswordLabel ?? '')
+                  : (accessibilityHidePasswordLabel ?? '')
               }
             />
           ) : undefined
@@ -268,8 +268,8 @@ const TextFieldWithForwardRef = forwardRef<HTMLInputElement, Props>(function Tex
             accessibilityChecked={!isCurrentlyPasswordType}
             accessibilityLabel={
               isCurrentlyPasswordType
-                ? accessibilityShowPasswordLabel ?? ''
-                : accessibilityHidePasswordLabel ?? ''
+                ? (accessibilityShowPasswordLabel ?? '')
+                : (accessibilityHidePasswordLabel ?? '')
             }
             icon={isCurrentlyPasswordType ? 'eye' : 'eye-hide'}
             onClick={() => {
@@ -278,8 +278,8 @@ const TextFieldWithForwardRef = forwardRef<HTMLInputElement, Props>(function Tex
             role="switch"
             tooltipText={
               isCurrentlyPasswordType
-                ? accessibilityShowPasswordLabel ?? ''
-                : accessibilityHidePasswordLabel ?? ''
+                ? (accessibilityShowPasswordLabel ?? '')
+                : (accessibilityHidePasswordLabel ?? '')
             }
           />
         ) : undefined

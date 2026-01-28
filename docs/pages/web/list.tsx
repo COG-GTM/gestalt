@@ -28,7 +28,7 @@ import typeExample2 from '../../examples/list/typeExample2';
 import useWhenDisplayingMoreThanTwo from '../../examples/list/useWhenDisplayingMoreThanTwo';
 
 const DOC_NAMES = ['List', 'ListItem'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function ListPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

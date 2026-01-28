@@ -38,7 +38,8 @@ The Core brand team created a [baseline brand palette](https://www.figma.com/fil
         Idea Pin tips - Using color fills to bring brand expression{' '}
       </Text>
       <Text>
-        Reach out to Core Brand for photography guidance, imagery and other types of visual assets.{' '}
+        Reach out to Core Brand for photography guidance, imagery and other types of visual
+        assets.{' '}
       </Text>
       <MainSection name="Color usage">
         <MainSection.Subsection

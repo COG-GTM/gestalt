@@ -29,7 +29,7 @@ import sections from '../../examples/dropdown/sections';
 import subtext from '../../examples/dropdown/subtext';
 
 const DOC_NAMES = ['Dropdown', 'DropdownItem', 'DropdownLink', 'DropdownSection'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function ComponentPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

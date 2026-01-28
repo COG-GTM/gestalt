@@ -19,7 +19,8 @@
 }
 
 .borderColorTransition {
-  transition: background-color 250ms cubic-bezier(0.25, 0.375, 0.1, 0.975),
+  transition:
+    background-color 250ms cubic-bezier(0.25, 0.375, 0.1, 0.975),
     border-color 250ms cubic-bezier(0.25, 0.375, 0.1, 0.975);
 }
 
@@ -97,10 +98,10 @@ html[dir="rtl"] .switch {
   height: var(--g-slider-height-on);
   margin: 2px;
   transform: translateX(16px);
-  transition-duration: var(--base-motion-duration-300),
-    var(--base-motion-duration-200);
-  transition-timing-function: var(--base-motion-easing-bounce),
-    var(--base-motion-easing-linear);
+  transition-duration:
+    var(--base-motion-duration-300), var(--base-motion-duration-200);
+  transition-timing-function:
+    var(--base-motion-easing-bounce), var(--base-motion-easing-linear);
   width: var(--g-slider-height-on);
 }
 
@@ -109,8 +110,8 @@ html[dir="rtl"] .switch {
   height: var(--g-slider-height-off);
   margin: 3px;
   transition-duration: var(--base-motion-duration-200);
-  transition-timing-function: var(--base-motion-easing-lateral),
-    var(--base-motion-easing-linear);
+  transition-timing-function:
+    var(--base-motion-easing-lateral), var(--base-motion-easing-linear);
   width: var(--g-slider-height-off);
 }
 

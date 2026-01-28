@@ -126,8 +126,8 @@ const InternalDatePickerWithForwardRef = forwardRef<HTMLInputElement, ModifiedPr
             dayClassName={() => styles['react-datepicker__days']}
             endDate={
               selectedRange === DateRangeType.Primary
-                ? rangeEndDate ?? undefined
-                : secondaryRangeEndDate ?? undefined
+                ? (rangeEndDate ?? undefined)
+                : (secondaryRangeEndDate ?? undefined)
             }
             excludeDates={excludeDates && [...excludeDates]}
             highlightDates={
@@ -156,14 +156,14 @@ const InternalDatePickerWithForwardRef = forwardRef<HTMLInputElement, ModifiedPr
             }
             selected={
               selectedRange === DateRangeType.Primary
-                ? rangeStartDate ?? undefined
-                : secondaryRangeStartDate ?? undefined
+                ? (rangeStartDate ?? undefined)
+                : (secondaryRangeStartDate ?? undefined)
             }
             selectsRange
             startDate={
               selectedRange === DateRangeType.Primary
-                ? rangeStartDate ?? undefined
-                : secondaryRangeStartDate ?? undefined
+                ? (rangeStartDate ?? undefined)
+                : (secondaryRangeStartDate ?? undefined)
             }
           />
         </div>

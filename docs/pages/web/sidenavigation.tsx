@@ -51,7 +51,7 @@ const DOC_NAMES = [
   'SideNavigationGroup',
   'SideNavigationNestedGroup',
 ] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function SideNavigationPage({
   generatedDocGen,

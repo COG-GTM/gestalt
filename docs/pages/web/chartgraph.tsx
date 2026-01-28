@@ -65,7 +65,7 @@ import title from '../../examples/chartgraph/title';
 import tooltip from '../../examples/chartgraph/tooltip';
 
 const DOC_NAMES = ['ChartGraph', 'LegendIcon'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function ComponentPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   const MEDIUM_HEIGHT = 300;

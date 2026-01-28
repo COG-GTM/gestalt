@@ -22,7 +22,7 @@ import staticWithIcon from '../../examples/accordion/staticWithIcon';
 import staticWithIconButton from '../../examples/accordion/staticWithIconButton';
 
 const DOC_NAMES = ['Accordion', 'AccordionExpandable'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function DocsPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (
