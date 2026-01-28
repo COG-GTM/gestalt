@@ -7,7 +7,7 @@ exports[`PageHeader renders 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -15,7 +15,7 @@ exports[`PageHeader renders 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -23,7 +23,7 @@ exports[`PageHeader renders 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
@@ -31,7 +31,7 @@ exports[`PageHeader renders 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -60,7 +60,7 @@ exports[`PageHeader renders 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -75,7 +75,7 @@ exports[`PageHeader renders 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -101,7 +101,7 @@ exports[`PageHeader renders 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -109,7 +109,7 @@ exports[`PageHeader renders 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -128,7 +128,7 @@ exports[`PageHeader renders badge with type 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -136,7 +136,7 @@ exports[`PageHeader renders badge with type 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -144,7 +144,7 @@ exports[`PageHeader renders badge with type 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
@@ -152,7 +152,7 @@ exports[`PageHeader renders badge with type 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -181,7 +181,7 @@ exports[`PageHeader renders badge with type 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -196,7 +196,7 @@ exports[`PageHeader renders badge with type 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -248,7 +248,7 @@ exports[`PageHeader renders badge with type 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -256,7 +256,7 @@ exports[`PageHeader renders badge with type 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -275,7 +275,7 @@ exports[`PageHeader renders primary action 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -283,7 +283,7 @@ exports[`PageHeader renders primary action 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -291,7 +291,7 @@ exports[`PageHeader renders primary action 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
@@ -299,7 +299,7 @@ exports[`PageHeader renders primary action 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -328,7 +328,7 @@ exports[`PageHeader renders primary action 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -343,7 +343,7 @@ exports[`PageHeader renders primary action 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -369,7 +369,7 @@ exports[`PageHeader renders primary action 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -377,7 +377,7 @@ exports[`PageHeader renders primary action 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -397,7 +397,7 @@ exports[`PageHeader renders primary action 1`] = `
                     <div
                       className="box xsDisplayFlex xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "height": 48,
                         }
                       }
@@ -459,7 +459,7 @@ exports[`PageHeader renders primary action 1`] = `
                     <div
                       className="pog roundingCircle transparent"
                       style={
-                        Object {
+                        {
                           "height": 48,
                           "width": 48,
                         }
@@ -498,7 +498,7 @@ exports[`PageHeader renders secondary action 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -506,7 +506,7 @@ exports[`PageHeader renders secondary action 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -514,7 +514,7 @@ exports[`PageHeader renders secondary action 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
@@ -522,7 +522,7 @@ exports[`PageHeader renders secondary action 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -551,7 +551,7 @@ exports[`PageHeader renders secondary action 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -566,7 +566,7 @@ exports[`PageHeader renders secondary action 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -592,7 +592,7 @@ exports[`PageHeader renders secondary action 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -600,7 +600,7 @@ exports[`PageHeader renders secondary action 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -620,7 +620,7 @@ exports[`PageHeader renders secondary action 1`] = `
                     <div
                       className="box xsDisplayFlex xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "height": 48,
                         }
                       }
@@ -652,7 +652,7 @@ exports[`PageHeader renders secondary action 1`] = `
                     <div
                       className="box xsDisplayFlex xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "height": 48,
                         }
                       }
@@ -714,7 +714,7 @@ exports[`PageHeader renders secondary action 1`] = `
                     <div
                       className="pog roundingCircle transparent"
                       style={
-                        Object {
+                        {
                           "height": 48,
                           "width": 48,
                         }
@@ -753,7 +753,7 @@ exports[`PageHeader renders subtext 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -761,7 +761,7 @@ exports[`PageHeader renders subtext 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -769,7 +769,7 @@ exports[`PageHeader renders subtext 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
@@ -777,7 +777,7 @@ exports[`PageHeader renders subtext 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -806,7 +806,7 @@ exports[`PageHeader renders subtext 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -821,7 +821,7 @@ exports[`PageHeader renders subtext 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -860,7 +860,7 @@ exports[`PageHeader renders subtext 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -868,7 +868,7 @@ exports[`PageHeader renders subtext 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -887,7 +887,7 @@ exports[`PageHeader renders within a max width 1`] = `
   <div
     className="box default paddingX800 paddingY400"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -895,7 +895,7 @@ exports[`PageHeader renders within a max width 1`] = `
     <div
       className="Flex rowGap0 columnGap0 flexGrow justifyCenter xsDirectionRow"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }
@@ -903,7 +903,7 @@ exports[`PageHeader renders within a max width 1`] = `
       <div
         className="Flex rowGap0 columnGap0 flexGrow xsDirectionRow"
         style={
-          Object {
+          {
             "maxWidth": "60%",
           }
         }
@@ -911,7 +911,7 @@ exports[`PageHeader renders within a max width 1`] = `
         <div
           className="FlexItem flexGrow selfCenter"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -940,7 +940,7 @@ exports[`PageHeader renders within a max width 1`] = `
                         <h1
                           className="Heading fontSize400 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -955,7 +955,7 @@ exports[`PageHeader renders within a max width 1`] = `
                         <h1
                           className="Heading fontSize600 default alignStart breakAll lineClamp"
                           style={
-                            Object {
+                            {
                               "WebkitLineClamp": 1,
                             }
                           }
@@ -994,7 +994,7 @@ exports[`PageHeader renders within a max width 1`] = `
         <div
           className="FlexItem flexNone"
           style={
-            Object {
+            {
               "minWidth": 0,
             }
           }
@@ -1002,7 +1002,7 @@ exports[`PageHeader renders within a max width 1`] = `
           <div
             className="Flex rowGap800 columnGap0 xsDirectionRow xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }

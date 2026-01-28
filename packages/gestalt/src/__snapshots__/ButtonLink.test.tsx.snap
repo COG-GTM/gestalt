@@ -29,7 +29,7 @@ exports[`ButtonLink renders 1`] = `
   <div
     className="box relative"
     style={
-      Object {
+      {
         "display": "inline",
       }
     }
@@ -70,7 +70,7 @@ exports[`ButtonLink renders disabled 1`] = `
   <div
     className="box relative"
     style={
-      Object {
+      {
         "display": "inline",
       }
     }
@@ -113,7 +113,7 @@ exports[`ButtonLink renders with icon on the right 1`] = `
   <div
     className="box marginStart150"
     style={
-      Object {
+      {
         "height": 12,
         "width": 12,
       }
@@ -136,7 +136,7 @@ exports[`ButtonLink renders with icon on the right 1`] = `
   <div
     className="box relative"
     style={
-      Object {
+      {
         "display": "inline",
       }
     }

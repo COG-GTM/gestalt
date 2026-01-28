@@ -25,7 +25,7 @@ exports[`ButtonSocial Renders apple service with login 1`] = `
     <div
       className="box"
       style={
-        Object {
+        {
           "left": "50%",
           "position": "absolute",
           "transform": " translate(-50%, 0%)",
@@ -68,7 +68,7 @@ exports[`ButtonSocial Renders email service 1`] = `
     <div
       className="box"
       style={
-        Object {
+        {
           "left": "50%",
           "position": "absolute",
           "transform": " translate(-50%, 0%)",

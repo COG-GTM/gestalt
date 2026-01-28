@@ -7,7 +7,7 @@ exports[`renders correctly 1`] = `
   <td
     className="td"
     style={
-      Object {
+      {
         "left": undefined,
         "right": undefined,
       }
@@ -38,7 +38,7 @@ exports[`renders correctly 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 24,
               "width": 24,
             }
@@ -74,7 +74,7 @@ exports[`renders correctly with explicit hover 1`] = `
   <td
     className="td"
     style={
-      Object {
+      {
         "left": undefined,
         "right": undefined,
       }
@@ -105,7 +105,7 @@ exports[`renders correctly with explicit hover 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 24,
               "width": 24,
             }
@@ -141,7 +141,7 @@ exports[`renders correctly without hover 1`] = `
   <td
     className="td"
     style={
-      Object {
+      {
         "left": undefined,
         "right": undefined,
       }
@@ -172,7 +172,7 @@ exports[`renders correctly without hover 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 24,
               "width": 24,
             }

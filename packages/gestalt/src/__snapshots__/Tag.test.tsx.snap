@@ -5,7 +5,7 @@ exports[`Tag clips long strings 1`] = `
   aria-disabled={false}
   className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "height": 32,
       "maxWidth": 300,
     }
@@ -14,7 +14,7 @@ exports[`Tag clips long strings 1`] = `
   <div
     className="box marginEnd500 xsDisplayFlex xsItemsCenter"
     style={
-      Object {
+      {
         "height": "100%",
       }
     }
@@ -22,7 +22,7 @@ exports[`Tag clips long strings 1`] = `
     <span
       className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
       style={
-        Object {
+        {
           "WebkitLineClamp": 1,
         }
       }
@@ -41,7 +41,7 @@ exports[`Tag clips long strings 1`] = `
         <div
           className="box justifyCenter xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "marginTop": "1px",
               "width": "100%",
             }
@@ -72,7 +72,7 @@ exports[`Tag renders 1`] = `
   aria-disabled={false}
   className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "height": 32,
       "maxWidth": 300,
     }
@@ -81,7 +81,7 @@ exports[`Tag renders 1`] = `
   <div
     className="box marginEnd500 xsDisplayFlex xsItemsCenter"
     style={
-      Object {
+      {
         "height": "100%",
       }
     }
@@ -89,7 +89,7 @@ exports[`Tag renders 1`] = `
     <span
       className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
       style={
-        Object {
+        {
           "WebkitLineClamp": 1,
         }
       }
@@ -108,7 +108,7 @@ exports[`Tag renders 1`] = `
         <div
           className="box justifyCenter xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "marginTop": "1px",
               "width": "100%",
             }
@@ -139,7 +139,7 @@ exports[`Tag renders a disabled tag 1`] = `
   aria-disabled={true}
   className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "border": "solid 1px var(--color-border-tag-disabled)",
       "height": 32,
       "maxWidth": 300,
@@ -149,7 +149,7 @@ exports[`Tag renders a disabled tag 1`] = `
   <div
     className="box marginEnd0 xsDisplayFlex xsItemsCenter"
     style={
-      Object {
+      {
         "height": "100%",
       }
     }
@@ -157,7 +157,7 @@ exports[`Tag renders a disabled tag 1`] = `
     <span
       className="subtle alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
       style={
-        Object {
+        {
           "WebkitLineClamp": 1,
         }
       }
@@ -177,7 +177,7 @@ exports[`Tag renders a tag with a warning state 1`] = `
   aria-disabled={false}
   className="box paddingX200 paddingY100 relative rounding2 warningBase xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "height": 32,
       "maxWidth": 300,
     }
@@ -186,7 +186,7 @@ exports[`Tag renders a tag with a warning state 1`] = `
   <div
     className="box marginEnd500 xsDisplayFlex xsItemsCenter"
     style={
-      Object {
+      {
         "height": "100%",
       }
     }
@@ -211,7 +211,7 @@ exports[`Tag renders a tag with a warning state 1`] = `
     <span
       className="inverse alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
       style={
-        Object {
+        {
           "WebkitLineClamp": 1,
         }
       }
@@ -230,7 +230,7 @@ exports[`Tag renders a tag with a warning state 1`] = `
         <div
           className="box justifyCenter xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "marginTop": "1px",
               "width": "100%",
             }
@@ -261,7 +261,7 @@ exports[`Tag renders a tag with an error state 1`] = `
   aria-disabled={false}
   className="box errorBase paddingX200 paddingY100 relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "height": 32,
       "maxWidth": 300,
     }
@@ -270,7 +270,7 @@ exports[`Tag renders a tag with an error state 1`] = `
   <div
     className="box marginEnd500 xsDisplayFlex xsItemsCenter"
     style={
-      Object {
+      {
         "height": "100%",
       }
     }
@@ -295,7 +295,7 @@ exports[`Tag renders a tag with an error state 1`] = `
     <span
       className="inverse alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
       style={
-        Object {
+        {
           "WebkitLineClamp": 1,
         }
       }
@@ -314,7 +314,7 @@ exports[`Tag renders a tag with an error state 1`] = `
         <div
           className="box justifyCenter xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "marginTop": "1px",
               "width": "100%",
             }

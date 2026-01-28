@@ -4,7 +4,7 @@ exports[`<ActivationCard /> Needs attention ActivationCard 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -14,7 +14,7 @@ exports[`<ActivationCard /> Needs attention ActivationCard 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }
@@ -71,7 +71,7 @@ exports[`<ActivationCard /> Not started ActivationCard 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -81,7 +81,7 @@ exports[`<ActivationCard /> Not started ActivationCard 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }
@@ -121,7 +121,7 @@ exports[`<ActivationCard /> Pending ActivationCard 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -131,7 +131,7 @@ exports[`<ActivationCard /> Pending ActivationCard 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }
@@ -188,7 +188,7 @@ exports[`<ActivationCard /> complete ActivationCard 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -249,7 +249,7 @@ exports[`<ActivationCard /> message + title + link + dismissButton 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -259,7 +259,7 @@ exports[`<ActivationCard /> message + title + link + dismissButton 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }
@@ -369,7 +369,7 @@ exports[`<ActivationCard /> message + title + link + dismissButton 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -399,7 +399,7 @@ exports[`<ActivationCard /> message + title + link 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -409,7 +409,7 @@ exports[`<ActivationCard /> message + title + link 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }
@@ -500,7 +500,7 @@ exports[`<ActivationCard /> message + title 1`] = `
 <div
   className="box default flexGrow justifyCenter paddingX600 paddingY600 relative rounding4 shadow xsDirectionColumn xsDisplayFlex"
   style={
-    Object {
+    {
       "height": "100%",
       "maxWidth": 400,
       "width": "100%",
@@ -510,7 +510,7 @@ exports[`<ActivationCard /> message + title 1`] = `
   <div
     className="box contentCenter xsDisplayFlex"
     style={
-      Object {
+      {
         "height": 24,
       }
     }

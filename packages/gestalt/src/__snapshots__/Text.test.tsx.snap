@@ -10,7 +10,7 @@ exports[`Text lineClamp should add a title when the children are text only 1`] =
 <div
   className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }
@@ -24,7 +24,7 @@ exports[`Text lineClamp should not add a title when the children are objects 1`]
 <div
   className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }

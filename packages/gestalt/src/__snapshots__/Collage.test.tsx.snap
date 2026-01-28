@@ -4,7 +4,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 300,
     }
@@ -13,7 +13,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 149.5,
         "left": 0,
         "top": 0,
@@ -23,7 +23,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 149.5,
           "width": 149,
         }
@@ -35,7 +35,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 0,
@@ -45,7 +45,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 149,
         }
@@ -57,7 +57,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 101,
@@ -67,7 +67,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 149,
         }
@@ -79,7 +79,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 48.5,
         "left": 0,
         "top": 151.5,
@@ -89,7 +89,7 @@ exports[`<Collage /> should match the snapshot 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 48.5,
           "width": 149,
         }
@@ -105,7 +105,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 300,
     }
@@ -114,7 +114,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 0,
@@ -124,7 +124,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 98.66666666666667,
         }
@@ -136,7 +136,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 149.5,
         "left": 100.66666666666667,
         "top": 0,
@@ -146,7 +146,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 149.5,
           "width": 98.66666666666667,
         }
@@ -158,7 +158,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 201.33333333333334,
         "top": 0,
@@ -168,7 +168,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 98.66666666666667,
         }
@@ -180,7 +180,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 101,
@@ -190,7 +190,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 98.66666666666667,
         }
@@ -202,7 +202,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 201.33333333333334,
         "top": 101,
@@ -212,7 +212,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 98.66666666666667,
         }
@@ -224,7 +224,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 48.5,
         "left": 100.66666666666667,
         "top": 151.5,
@@ -234,7 +234,7 @@ exports[`<Collage /> should match the snapshot for 3 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 48.5,
           "width": 98.66666666666667,
         }
@@ -250,7 +250,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 300,
     }
@@ -259,7 +259,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 0,
@@ -269,7 +269,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -281,7 +281,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 149.5,
         "left": 75.5,
         "top": 0,
@@ -291,7 +291,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 149.5,
           "width": 73.5,
         }
@@ -303,7 +303,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 0,
@@ -313,7 +313,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -325,7 +325,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 226.5,
         "top": 0,
@@ -335,7 +335,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -347,7 +347,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 101,
@@ -357,7 +357,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -369,7 +369,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 101,
@@ -379,7 +379,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -391,7 +391,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 226.5,
         "top": 101,
@@ -401,7 +401,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -413,7 +413,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 48.5,
         "left": 75.5,
         "top": 151.5,
@@ -423,7 +423,7 @@ exports[`<Collage /> should match the snapshot for 4 columns 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 48.5,
           "width": 73.5,
         }
@@ -439,7 +439,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 300,
     }
@@ -448,7 +448,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 0,
@@ -458,7 +458,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -470,7 +470,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 48.5,
         "left": 75.5,
         "top": 0,
@@ -480,7 +480,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 48.5,
           "width": 73.5,
         }
@@ -492,7 +492,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 0,
@@ -502,7 +502,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -514,7 +514,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 226.5,
         "top": 0,
@@ -524,7 +524,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -536,7 +536,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 149.5,
         "left": 75.5,
         "top": 50.5,
@@ -546,7 +546,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 149.5,
           "width": 73.5,
         }
@@ -558,7 +558,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 0,
         "top": 101,
@@ -568,7 +568,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -580,7 +580,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 101,
@@ -590,7 +590,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -602,7 +602,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 226.5,
         "top": 101,
@@ -612,7 +612,7 @@ exports[`<Collage /> should match the snapshot for 4 columns with a custom layou
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 73.5,
         }
@@ -628,7 +628,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 300,
     }
@@ -637,7 +637,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 200,
         "left": 0,
         "top": 0,
@@ -647,7 +647,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 200,
           "width": 149,
         }
@@ -659,7 +659,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 0,
@@ -669,7 +669,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 149,
         }
@@ -681,7 +681,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 99,
         "left": 151,
         "top": 101,
@@ -691,7 +691,7 @@ exports[`<Collage /> should match the snapshot when cover image is used 1`] = `
   >
     <div
       style={
-        Object {
+        {
           "height": 99,
           "width": 149,
         }

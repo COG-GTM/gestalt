@@ -4,7 +4,7 @@ exports[`Collection with default viewport 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 200,
     }
@@ -13,7 +13,7 @@ exports[`Collection with default viewport 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 0,
         "top": 0,
@@ -28,7 +28,7 @@ exports[`Collection with default viewport 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 100,
         "top": 100,
@@ -47,7 +47,7 @@ exports[`Collection with limited viewport 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 200,
     }
@@ -56,7 +56,7 @@ exports[`Collection with limited viewport 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 100,
         "top": 100,
@@ -75,7 +75,7 @@ exports[`Collection with limited viewport and a few items 1`] = `
 <div
   className="relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": 200,
     }
@@ -84,7 +84,7 @@ exports[`Collection with limited viewport and a few items 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 0,
         "top": 0,
@@ -99,7 +99,7 @@ exports[`Collection with limited viewport and a few items 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 100,
         "top": 0,
@@ -114,7 +114,7 @@ exports[`Collection with limited viewport and a few items 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 0,
         "top": 100,
@@ -129,7 +129,7 @@ exports[`Collection with limited viewport and a few items 1`] = `
   <div
     className="absolute"
     style={
-      Object {
+      {
         "height": 100,
         "left": 100,
         "top": 100,

@@ -44,7 +44,7 @@ exports[`VideoControls for double digit minutes 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -61,7 +61,7 @@ exports[`VideoControls for double digit minutes 1`] = `
     <div
       className="box relative"
       style={
-        Object {
+        {
           "height": 16,
         }
       }
@@ -87,7 +87,7 @@ exports[`VideoControls for double digit minutes 1`] = `
         <div
           className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
           style={
-            Object {
+            {
               "height": 4,
             }
           }
@@ -95,7 +95,7 @@ exports[`VideoControls for double digit minutes 1`] = `
           <div
             className="box light rounding2"
             style={
-              Object {
+              {
                 "height": "100%",
                 "width": "100%",
               }
@@ -104,7 +104,7 @@ exports[`VideoControls for double digit minutes 1`] = `
           <div
             className="box circle light marginStartN200"
             style={
-              Object {
+              {
                 "height": 16,
                 "marginTop": -6,
                 "width": 16,
@@ -118,7 +118,7 @@ exports[`VideoControls for double digit minutes 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -213,7 +213,7 @@ exports[`VideoControls for double digit seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -230,7 +230,7 @@ exports[`VideoControls for double digit seconds 1`] = `
     <div
       className="box relative"
       style={
-        Object {
+        {
           "height": 16,
         }
       }
@@ -256,7 +256,7 @@ exports[`VideoControls for double digit seconds 1`] = `
         <div
           className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
           style={
-            Object {
+            {
               "height": 4,
             }
           }
@@ -264,7 +264,7 @@ exports[`VideoControls for double digit seconds 1`] = `
           <div
             className="box light rounding2"
             style={
-              Object {
+              {
                 "height": "100%",
                 "width": "100%",
               }
@@ -273,7 +273,7 @@ exports[`VideoControls for double digit seconds 1`] = `
           <div
             className="box circle light marginStartN200"
             style={
-              Object {
+              {
                 "height": 16,
                 "marginTop": -6,
                 "width": 16,
@@ -287,7 +287,7 @@ exports[`VideoControls for double digit seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -382,7 +382,7 @@ exports[`VideoControls for single digit minutes 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -399,7 +399,7 @@ exports[`VideoControls for single digit minutes 1`] = `
     <div
       className="box relative"
       style={
-        Object {
+        {
           "height": 16,
         }
       }
@@ -425,7 +425,7 @@ exports[`VideoControls for single digit minutes 1`] = `
         <div
           className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
           style={
-            Object {
+            {
               "height": 4,
             }
           }
@@ -433,7 +433,7 @@ exports[`VideoControls for single digit minutes 1`] = `
           <div
             className="box light rounding2"
             style={
-              Object {
+              {
                 "height": "100%",
                 "width": "100%",
               }
@@ -442,7 +442,7 @@ exports[`VideoControls for single digit minutes 1`] = `
           <div
             className="box circle light marginStartN200"
             style={
-              Object {
+              {
                 "height": 16,
                 "marginTop": -6,
                 "width": 16,
@@ -456,7 +456,7 @@ exports[`VideoControls for single digit minutes 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -551,7 +551,7 @@ exports[`VideoControls for single digit seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -568,7 +568,7 @@ exports[`VideoControls for single digit seconds 1`] = `
     <div
       className="box relative"
       style={
-        Object {
+        {
           "height": 16,
         }
       }
@@ -594,7 +594,7 @@ exports[`VideoControls for single digit seconds 1`] = `
         <div
           className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
           style={
-            Object {
+            {
               "height": 4,
             }
           }
@@ -602,7 +602,7 @@ exports[`VideoControls for single digit seconds 1`] = `
           <div
             className="box light rounding2"
             style={
-              Object {
+              {
                 "height": "100%",
                 "width": "100%",
               }
@@ -611,7 +611,7 @@ exports[`VideoControls for single digit seconds 1`] = `
           <div
             className="box circle light marginStartN200"
             style={
-              Object {
+              {
                 "height": 16,
                 "marginTop": -6,
                 "width": 16,
@@ -625,7 +625,7 @@ exports[`VideoControls for single digit seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -720,7 +720,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }
@@ -737,7 +737,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
     <div
       className="box relative"
       style={
-        Object {
+        {
           "height": 16,
         }
       }
@@ -763,7 +763,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
         <div
           className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
           style={
-            Object {
+            {
               "height": 4,
             }
           }
@@ -771,7 +771,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
           <div
             className="box light rounding2"
             style={
-              Object {
+              {
                 "height": "100%",
                 "width": "100%",
               }
@@ -780,7 +780,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
           <div
             className="box circle light marginStartN200"
             style={
-              Object {
+              {
                 "height": 16,
                 "marginTop": -6,
                 "width": 16,
@@ -794,7 +794,7 @@ exports[`VideoControls rounds for partial seconds 1`] = `
   <div
     className="box paddingX200 paddingY200"
     style={
-      Object {
+      {
         "width": 50,
       }
     }

@@ -40,7 +40,7 @@ exports[`HelpButton renders correctly 1`] = `
         <div
           className="box circle justifyCenter tertiary xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": 16,
               "width": 16,
             }
@@ -106,7 +106,7 @@ exports[`HelpButton renders with changing direction to show the popover 1`] = `
         <div
           className="box circle justifyCenter tertiary xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": 16,
               "width": 16,
             }
@@ -172,7 +172,7 @@ exports[`HelpButton renders with default link and accessibility link label 1`] =
         <div
           className="box circle justifyCenter tertiary xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": 16,
               "width": 16,
             }
@@ -238,7 +238,7 @@ exports[`HelpButton renders with default link and no accessibility label 1`] = `
         <div
           className="box circle justifyCenter tertiary xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": 16,
               "width": 16,
             }
@@ -304,7 +304,7 @@ exports[`HelpButton renders with link and no default link label 1`] = `
         <div
           className="box circle justifyCenter tertiary xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": 16,
               "width": 16,
             }

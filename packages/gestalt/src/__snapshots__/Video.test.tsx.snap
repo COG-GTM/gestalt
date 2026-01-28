@@ -4,7 +4,7 @@ exports[`Video with callbacks 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -44,7 +44,7 @@ exports[`Video with children 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -162,7 +162,7 @@ exports[`Video with children 1`] = `
         <div
           className="absolute box light marginTop100 rounding4"
           style={
-            Object {
+            {
               "height": 2,
               "width": 20,
             }
@@ -173,7 +173,7 @@ exports[`Video with children 1`] = `
     <div
       className="box paddingX200 paddingY200"
       style={
-        Object {
+        {
           "width": 50,
         }
       }
@@ -190,7 +190,7 @@ exports[`Video with children 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "height": 16,
           }
         }
@@ -216,7 +216,7 @@ exports[`Video with children 1`] = `
           <div
             className="absolute box left0 right0 rounding2 secondary xsDisplayFlex"
             style={
-              Object {
+              {
                 "height": 4,
               }
             }
@@ -224,7 +224,7 @@ exports[`Video with children 1`] = `
             <div
               className="box light rounding2"
               style={
-                Object {
+                {
                   "height": "100%",
                   "width": "NaN%",
                 }
@@ -233,7 +233,7 @@ exports[`Video with children 1`] = `
             <div
               className="box circle light marginStartN200"
               style={
-                Object {
+                {
                   "height": 16,
                   "marginTop": -6,
                   "width": 16,
@@ -247,7 +247,7 @@ exports[`Video with children 1`] = `
     <div
       className="box paddingX200 paddingY200"
       style={
-        Object {
+        {
           "width": 50,
         }
       }
@@ -303,7 +303,7 @@ exports[`Video with crossOrigin 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -343,7 +343,7 @@ exports[`Video with dataTestId 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -382,7 +382,7 @@ exports[`Video with media attributes 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -423,7 +423,7 @@ exports[`Video with multiple sources 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -470,7 +470,7 @@ exports[`Video with objectFit 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -498,7 +498,7 @@ exports[`Video with objectFit 1`] = `
     preload="auto"
     src="https://media.w3.org/2010/05/sintel/trailer_hd.mp4"
     style={
-      Object {
+      {
         "objectFit": "contain",
       }
     }
@@ -515,7 +515,7 @@ exports[`Video with source 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }
@@ -555,7 +555,7 @@ exports[`Video with startTime 1`] = `
 <div
   className="player blackBg"
   style={
-    Object {
+    {
       "height": 0,
       "paddingBottom": "100%",
     }

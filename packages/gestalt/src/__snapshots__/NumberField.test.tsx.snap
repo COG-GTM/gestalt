@@ -15,7 +15,7 @@ exports[`NumberField NumberField normal 1`] = `
       onClick={[Function]}
       onFocus={[Function]}
       onKeyDown={[Function]}
-      pattern="\\\\d*"
+      pattern="\\d*"
       readOnly={false}
       type="number"
     />
@@ -40,7 +40,7 @@ exports[`NumberField NumberField with autocomplete 1`] = `
       onClick={[Function]}
       onFocus={[Function]}
       onKeyDown={[Function]}
-      pattern="\\\\d*"
+      pattern="\\d*"
       readOnly={false}
       type="number"
     />
@@ -64,7 +64,7 @@ exports[`NumberField NumberField with enterKeyHint 1`] = `
       onClick={[Function]}
       onFocus={[Function]}
       onKeyDown={[Function]}
-      pattern="\\\\d*"
+      pattern="\\d*"
       readOnly={false}
       type="number"
     />
@@ -87,7 +87,7 @@ exports[`NumberField NumberField with error 1`] = `
       onClick={[Function]}
       onFocus={[Function]}
       onKeyDown={[Function]}
-      pattern="\\\\d*"
+      pattern="\\d*"
       readOnly={false}
       type="number"
     />
@@ -160,7 +160,7 @@ exports[`NumberField NumberField with name 1`] = `
       onClick={[Function]}
       onFocus={[Function]}
       onKeyDown={[Function]}
-      pattern="\\\\d*"
+      pattern="\\d*"
       readOnly={false}
       type="number"
     />

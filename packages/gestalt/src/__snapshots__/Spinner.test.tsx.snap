@@ -41,7 +41,7 @@ exports[`Spinner renders label 1`] = `
       <div
         className="box"
         style={
-          Object {
+          {
             "minWidth": 200,
           }
         }

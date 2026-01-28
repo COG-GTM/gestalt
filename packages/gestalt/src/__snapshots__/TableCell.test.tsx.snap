@@ -4,7 +4,7 @@ exports[`renders correctly 1`] = `
 <td
   className="td"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }
@@ -18,7 +18,7 @@ exports[`renders correctly when sticky and with shadows 1`] = `
 <td
   className="td columnSticky columnStickyShadow"
   style={
-    Object {
+    {
       "left": 120,
       "right": 120,
     }
@@ -34,7 +34,7 @@ exports[`renders correctly with colSpan and rowSpan 1`] = `
   colSpan={3}
   rowSpan={2}
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }

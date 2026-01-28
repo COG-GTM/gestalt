@@ -5,7 +5,7 @@ exports[`renders correctly when active 1`] = `
   className="th"
   scope="col"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }
@@ -14,7 +14,7 @@ exports[`renders correctly when active 1`] = `
   <div
     className="box xsDisplayInlineBlock"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -45,7 +45,7 @@ exports[`renders correctly when active 1`] = `
         <div
           className="box marginStart200"
           style={
-            Object {
+            {
               "visibility": "visible",
             }
           }
@@ -75,7 +75,7 @@ exports[`renders correctly when inactive 1`] = `
   className="th"
   scope="col"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }
@@ -84,7 +84,7 @@ exports[`renders correctly when inactive 1`] = `
   <div
     className="box xsDisplayInlineBlock"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -115,7 +115,7 @@ exports[`renders correctly when inactive 1`] = `
         <div
           className="box marginStart200"
           style={
-            Object {
+            {
               "visibility": "hidden",
             }
           }
@@ -145,7 +145,7 @@ exports[`sortable cell has end align 1`] = `
   className="th"
   scope="col"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }
@@ -154,7 +154,7 @@ exports[`sortable cell has end align 1`] = `
   <div
     className="box xsDisplayInlineBlock"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -184,7 +184,7 @@ exports[`sortable cell has end align 1`] = `
         <div
           className="box marginEnd200"
           style={
-            Object {
+            {
               "visibility": "visible",
             }
           }

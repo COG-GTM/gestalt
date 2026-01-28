@@ -4,7 +4,7 @@ exports[`TagData TagData has a tooltip 1`] = `
 <div
   className="box relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "maxWidth": 300,
     }
   }
@@ -42,7 +42,7 @@ exports[`TagData TagData has a tooltip 1`] = `
         <div
           className="solid transparentBorder tagMedium primary tagWrapperRounded"
           style={
-            Object {
+            {
               "backgroundColor": "#0081fe1A",
               "borderColor": "#0081fe",
             }
@@ -51,7 +51,7 @@ exports[`TagData TagData has a tooltip 1`] = `
           <div
             className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -59,7 +59,7 @@ exports[`TagData TagData has a tooltip 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -85,7 +85,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -123,7 +123,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#003c961A",
                   "borderColor": "#003c96",
                 }
@@ -132,7 +132,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -140,7 +140,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -161,7 +161,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -199,7 +199,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#11a69c1A",
                   "borderColor": "#11a69c",
                 }
@@ -208,7 +208,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -216,7 +216,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -237,7 +237,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -275,7 +275,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#924af71A",
                   "borderColor": "#924af7",
                 }
@@ -284,7 +284,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -292,7 +292,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -313,7 +313,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -351,7 +351,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#d177111A",
                   "borderColor": "#d17711",
                 }
@@ -360,7 +360,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -368,7 +368,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -389,7 +389,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -427,7 +427,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#0081fe1A",
                   "borderColor": "#0081fe",
                 }
@@ -436,7 +436,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -444,7 +444,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -465,7 +465,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -503,7 +503,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#ff53831A",
                   "borderColor": "#ff5383",
                 }
@@ -512,7 +512,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -520,7 +520,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -541,7 +541,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -579,7 +579,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#00ab551A",
                   "borderColor": "#00ab55",
                 }
@@ -588,7 +588,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -596,7 +596,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -617,7 +617,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -655,7 +655,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#4003871A",
                   "borderColor": "#400387",
                 }
@@ -664,7 +664,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -672,7 +672,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -693,7 +693,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -731,7 +731,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#f2681f1A",
                   "borderColor": "#f2681f",
                 }
@@ -740,7 +740,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -748,7 +748,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -769,7 +769,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -807,7 +807,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#0050621A",
                   "borderColor": "#005062",
                 }
@@ -816,7 +816,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -824,7 +824,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -845,7 +845,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -883,7 +883,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#de2c621A",
                   "borderColor": "#de2c62",
                 }
@@ -892,7 +892,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -900,7 +900,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -921,7 +921,7 @@ exports[`TagData renders all colors as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -959,7 +959,7 @@ exports[`TagData renders all colors as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#660e001A",
                   "borderColor": "#660e00",
                 }
@@ -968,7 +968,7 @@ exports[`TagData renders all colors as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -976,7 +976,7 @@ exports[`TagData renders all colors as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -1004,7 +1004,7 @@ exports[`TagData renders base color as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -1042,7 +1042,7 @@ exports[`TagData renders base color as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium secondary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#0081fe1A",
                   "borderColor": "#0081fe",
                 }
@@ -1051,7 +1051,7 @@ exports[`TagData renders base color as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -1071,7 +1071,7 @@ exports[`TagData renders base color as expected 1`] = `
                         <div
                           className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                           style={
-                            Object {
+                            {
                               "backgroundColor": "#0081fe",
                               "borderColor": "var(--color-transparent)",
                             }
@@ -1115,7 +1115,7 @@ exports[`TagData renders base color as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -1136,7 +1136,7 @@ exports[`TagData renders base color as expected 1`] = `
     <div
       className="box relative rounding2 xsDisplayInlineBlock"
       style={
-        Object {
+        {
           "maxWidth": 300,
         }
       }
@@ -1174,7 +1174,7 @@ exports[`TagData renders base color as expected 1`] = `
             <div
               className="solid transparentBorder tagMedium primary tagWrapperRounded"
               style={
-                Object {
+                {
                   "backgroundColor": "#0081fe1A",
                   "borderColor": "#0081fe",
                 }
@@ -1183,7 +1183,7 @@ exports[`TagData renders base color as expected 1`] = `
               <div
                 className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": "100%",
                   }
                 }
@@ -1203,7 +1203,7 @@ exports[`TagData renders base color as expected 1`] = `
                         <div
                           className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                           style={
-                            Object {
+                            {
                               "backgroundColor": "#0081fe",
                               "borderColor": "var(--color-transparent)",
                             }
@@ -1247,7 +1247,7 @@ exports[`TagData renders base color as expected 1`] = `
                 <span
                   className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 1,
                     }
                   }
@@ -1269,7 +1269,7 @@ exports[`TagData renders disabled selected state 1`] = `
 <div
   className="box relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "maxWidth": 300,
     }
   }
@@ -1306,12 +1306,12 @@ exports[`TagData renders disabled selected state 1`] = `
       >
         <div
           className="solid transparentBorder tagMedium primary disabled tagWrapperRounded"
-          style={Object {}}
+          style={{}}
         >
           <div
             className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -1331,7 +1331,7 @@ exports[`TagData renders disabled selected state 1`] = `
                     <div
                       className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                       style={
-                        Object {
+                        {
                           "backgroundColor": "var(--color-gray-roboflow-300)",
                           "borderColor": "var(--color-transparent)",
                         }
@@ -1375,7 +1375,7 @@ exports[`TagData renders disabled selected state 1`] = `
             <span
               className="subtle alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -1395,7 +1395,7 @@ exports[`TagData renders disabled unselected state 1`] = `
 <div
   className="box relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "maxWidth": 300,
     }
   }
@@ -1432,12 +1432,12 @@ exports[`TagData renders disabled unselected state 1`] = `
       >
         <div
           className="solid transparentBorder tagMedium primary disabled tagWrapperRounded"
-          style={Object {}}
+          style={{}}
         >
           <div
             className="box marginEnd0 paddingX200 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -1457,7 +1457,7 @@ exports[`TagData renders disabled unselected state 1`] = `
                     <div
                       className="enabled border borderRadiusSm sizeSm check thickBorder"
                       style={
-                        Object {
+                        {
                           "backgroundColor": "var(--color-gray-roboflow-300)",
                           "borderColor": "var(--color-transparent)",
                         }
@@ -1487,7 +1487,7 @@ exports[`TagData renders disabled unselected state 1`] = `
             <span
               className="subtle alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -1507,7 +1507,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
 <div
   className="box relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "maxWidth": 300,
     }
   }
@@ -1545,7 +1545,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
         <div
           className="solid transparentBorder tagMedium primary tagWrapperRounded"
           style={
-            Object {
+            {
               "backgroundColor": "#924af71A",
               "borderColor": "#924af7",
             }
@@ -1554,7 +1554,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
           <div
             className="box marginEnd400 paddingX200 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -1574,7 +1574,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
                     <div
                       className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                       style={
-                        Object {
+                        {
                           "backgroundColor": "#924af7",
                           "borderColor": "var(--color-transparent)",
                         }
@@ -1618,7 +1618,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -1638,7 +1638,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
     onMouseEnter={[Function]}
     onMouseLeave={[Function]}
     style={
-      Object {
+      {
         "backgroundColor": "#924af71A",
         "borderColor": "#924af7",
       }
@@ -1648,7 +1648,7 @@ exports[`TagData renders dismisible button with color background 1`] = `
     <div
       className="box justifyCenter xsDisplayFlex xsItemsCenter"
       style={
-        Object {
+        {
           "width": "100%",
         }
       }
@@ -1675,7 +1675,7 @@ exports[`TagData renders dismissable button 1`] = `
 <div
   className="box relative rounding2 xsDisplayInlineBlock"
   style={
-    Object {
+    {
       "maxWidth": 300,
     }
   }
@@ -1713,7 +1713,7 @@ exports[`TagData renders dismissable button 1`] = `
         <div
           className="solid transparentBorder tagMedium primary tagWrapperRounded"
           style={
-            Object {
+            {
               "backgroundColor": "#0081fe1A",
               "borderColor": "#0081fe",
             }
@@ -1722,7 +1722,7 @@ exports[`TagData renders dismissable button 1`] = `
           <div
             className="box marginEnd400 paddingX200 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -1742,7 +1742,7 @@ exports[`TagData renders dismissable button 1`] = `
                     <div
                       className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                       style={
-                        Object {
+                        {
                           "backgroundColor": "#0081fe",
                           "borderColor": "var(--color-transparent)",
                         }
@@ -1786,7 +1786,7 @@ exports[`TagData renders dismissable button 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -1806,7 +1806,7 @@ exports[`TagData renders dismissable button 1`] = `
     onMouseEnter={[Function]}
     onMouseLeave={[Function]}
     style={
-      Object {
+      {
         "backgroundColor": "#0081fe1A",
         "borderColor": "#0081fe",
       }
@@ -1816,7 +1816,7 @@ exports[`TagData renders dismissable button 1`] = `
     <div
       className="box justifyCenter xsDisplayFlex xsItemsCenter"
       style={
-        Object {
+        {
           "width": "100%",
         }
       }
@@ -1847,7 +1847,7 @@ exports[`TagData renders tagdata in RTL mode as expected 1`] = `
   <div
     className="box relative rounding2 xsDisplayInlineBlock"
     style={
-      Object {
+      {
         "maxWidth": 300,
       }
     }
@@ -1873,12 +1873,12 @@ exports[`TagData renders tagdata in RTL mode as expected 1`] = `
     >
       <div
         className="solid transparentBorder tagMedium primary tagWrapperRounded"
-        style={Object {}}
+        style={{}}
       >
         <div
           className="box marginEnd400 paddingX200 xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": "100%",
             }
           }
@@ -1898,7 +1898,7 @@ exports[`TagData renders tagdata in RTL mode as expected 1`] = `
                   <div
                     className="enabled border borderRadiusSm sizeSm check thickBorder"
                     style={
-                      Object {
+                      {
                         "backgroundColor": "var(--color-background-formfield-primary)",
                         "borderColor": "var(--color-border-default)",
                       }
@@ -1928,7 +1928,7 @@ exports[`TagData renders tagdata in RTL mode as expected 1`] = `
           <span
             className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
             style={
-              Object {
+              {
                 "WebkitLineClamp": 1,
               }
             }
@@ -1945,13 +1945,13 @@ exports[`TagData renders tagdata in RTL mode as expected 1`] = `
       onClick={[Function]}
       onMouseEnter={[Function]}
       onMouseLeave={[Function]}
-      style={Object {}}
+      style={{}}
       type="button"
     >
       <div
         className="box justifyCenter xsDisplayFlex xsItemsCenter"
         style={
-          Object {
+          {
             "width": "100%",
           }
         }

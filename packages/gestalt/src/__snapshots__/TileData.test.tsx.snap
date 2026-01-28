@@ -40,7 +40,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor01"
             style={
-              Object {
+              {
                 "borderColor": "#003c96",
               }
             }
@@ -60,7 +60,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -71,7 +71,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -81,7 +81,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -90,7 +90,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -122,7 +122,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -181,7 +181,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor02"
             style={
-              Object {
+              {
                 "borderColor": "#11a69c",
               }
             }
@@ -201,7 +201,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -212,7 +212,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -222,7 +222,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -231,7 +231,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -263,7 +263,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -322,7 +322,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor03"
             style={
-              Object {
+              {
                 "borderColor": "#924af7",
               }
             }
@@ -342,7 +342,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -353,7 +353,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -363,7 +363,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -372,7 +372,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -404,7 +404,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -463,7 +463,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor04"
             style={
-              Object {
+              {
                 "borderColor": "#d17711",
               }
             }
@@ -483,7 +483,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -494,7 +494,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -504,7 +504,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -513,7 +513,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -545,7 +545,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -604,7 +604,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor05"
             style={
-              Object {
+              {
                 "borderColor": "#0081fe",
               }
             }
@@ -624,7 +624,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -635,7 +635,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -645,7 +645,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -654,7 +654,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -686,7 +686,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -745,7 +745,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor06"
             style={
-              Object {
+              {
                 "borderColor": "#ff5383",
               }
             }
@@ -765,7 +765,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -776,7 +776,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -786,7 +786,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -795,7 +795,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -827,7 +827,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -886,7 +886,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor07"
             style={
-              Object {
+              {
                 "borderColor": "#00ab55",
               }
             }
@@ -906,7 +906,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -917,7 +917,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -927,7 +927,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -936,7 +936,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -968,7 +968,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1027,7 +1027,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor08"
             style={
-              Object {
+              {
                 "borderColor": "#400387",
               }
             }
@@ -1047,7 +1047,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1058,7 +1058,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1068,7 +1068,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1077,7 +1077,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1109,7 +1109,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1168,7 +1168,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor09"
             style={
-              Object {
+              {
                 "borderColor": "#f2681f",
               }
             }
@@ -1188,7 +1188,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1199,7 +1199,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1209,7 +1209,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1218,7 +1218,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1250,7 +1250,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1309,7 +1309,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor10"
             style={
-              Object {
+              {
                 "borderColor": "#005062",
               }
             }
@@ -1329,7 +1329,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1340,7 +1340,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1350,7 +1350,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1359,7 +1359,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1391,7 +1391,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1450,7 +1450,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor11"
             style={
-              Object {
+              {
                 "borderColor": "#de2c62",
               }
             }
@@ -1470,7 +1470,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1481,7 +1481,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1491,7 +1491,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1500,7 +1500,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1532,7 +1532,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1591,7 +1591,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
           <div
             className="baseTile dataVisualizationColor12"
             style={
-              Object {
+              {
                 "borderColor": "#660e00",
               }
             }
@@ -1611,7 +1611,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1622,7 +1622,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1632,7 +1632,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1641,7 +1641,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1673,7 +1673,7 @@ exports[`TileData TileData renders all colors as expected 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1733,7 +1733,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
       <div
         className="baseTile dataVisualizationColor05"
         style={
-          Object {
+          {
             "borderColor": "#0081fe",
           }
         }
@@ -1753,7 +1753,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
                 <div
                   className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "minHeight": 24,
                     }
                   }
@@ -1764,7 +1764,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
                     <div
                       className="box"
                       style={
-                        Object {
+                        {
                           "maxWidth": 135,
                           "minHeight": "2em",
                           "minWidth": 80,
@@ -1774,7 +1774,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
                       <div
                         className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                         style={
-                          Object {
+                          {
                             "WebkitLineClamp": 2,
                           }
                         }
@@ -1783,7 +1783,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
                         <div
                           className="box relative"
                           style={
-                            Object {
+                            {
                               "display": "inline",
                             }
                           }
@@ -1815,7 +1815,7 @@ exports[`TileData TileData renders with tooltip 1`] = `
                       <div
                         className="box relative"
                         style={
-                          Object {
+                          {
                             "display": "inline",
                           }
                         }
@@ -1879,7 +1879,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
           <div
             className="baseTile dataVisualizationColor05"
             style={
-              Object {
+              {
                 "borderColor": "#0081fe",
               }
             }
@@ -1899,7 +1899,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -1910,7 +1910,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -1920,7 +1920,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -1928,7 +1928,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -1960,7 +1960,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -1992,7 +1992,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                       <div
                         className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                         style={
-                          Object {
+                          {
                             "backgroundColor": "#0081fe",
                             "borderColor": "var(--color-transparent)",
                           }
@@ -2075,7 +2075,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
           <div
             className="baseTile dataVisualizationColor05"
             style={
-              Object {
+              {
                 "borderColor": "#0081fe",
               }
             }
@@ -2095,7 +2095,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -2106,7 +2106,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -2116,7 +2116,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -2124,7 +2124,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -2156,7 +2156,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -2188,7 +2188,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                       <div
                         className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                         style={
-                          Object {
+                          {
                             "backgroundColor": "#0081fe",
                             "borderColor": "var(--color-transparent)",
                           }
@@ -2271,7 +2271,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
           <div
             className="baseTile dataVisualizationColor05"
             style={
-              Object {
+              {
                 "borderColor": "#0081fe",
               }
             }
@@ -2291,7 +2291,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                     <div
                       className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                       style={
-                        Object {
+                        {
                           "minHeight": 24,
                         }
                       }
@@ -2302,7 +2302,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                         <div
                           className="box"
                           style={
-                            Object {
+                            {
                               "maxWidth": 135,
                               "minHeight": "2em",
                               "minWidth": 80,
@@ -2312,7 +2312,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                             style={
-                              Object {
+                              {
                                 "WebkitLineClamp": 2,
                               }
                             }
@@ -2320,7 +2320,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                             <div
                               className="box relative"
                               style={
-                                Object {
+                                {
                                   "display": "inline",
                                 }
                               }
@@ -2352,7 +2352,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                           <div
                             className="box relative"
                             style={
-                              Object {
+                              {
                                 "display": "inline",
                               }
                             }
@@ -2384,7 +2384,7 @@ exports[`TileData TileData shows readonly checkboxes 1`] = `
                       <div
                         className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                         style={
-                          Object {
+                          {
                             "backgroundColor": "#0081fe",
                             "borderColor": "var(--color-transparent)",
                           }
@@ -2468,7 +2468,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
       <div
         className="baseTile dataVisualizationColor05"
         style={
-          Object {
+          {
             "borderColor": "#0081fe",
           }
         }
@@ -2488,7 +2488,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
                 <div
                   className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "minHeight": 24,
                     }
                   }
@@ -2499,7 +2499,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
                     <div
                       className="box"
                       style={
-                        Object {
+                        {
                           "maxWidth": 135,
                           "minHeight": "2em",
                           "minWidth": 80,
@@ -2509,7 +2509,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
                       <div
                         className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                         style={
-                          Object {
+                          {
                             "WebkitLineClamp": 2,
                           }
                         }
@@ -2518,7 +2518,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
                         <div
                           className="box relative"
                           style={
-                            Object {
+                            {
                               "display": "inline",
                             }
                           }
@@ -2550,7 +2550,7 @@ exports[`TileData TileData title truncates when really long 1`] = `
                       <div
                         className="box relative"
                         style={
-                          Object {
+                          {
                             "display": "inline",
                           }
                         }
@@ -2607,7 +2607,7 @@ exports[`TileData Tiledata is disabled 1`] = `
     >
       <div
         className="baseTile disabled"
-        style={Object {}}
+        style={{}}
       >
         <div
           className="Flex rowGap200 columnGap200 xsDirectionRow"
@@ -2624,7 +2624,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                 <div
                   className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "minHeight": 24,
                     }
                   }
@@ -2635,7 +2635,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                     <div
                       className="box"
                       style={
-                        Object {
+                        {
                           "maxWidth": 135,
                           "minHeight": "2em",
                           "minWidth": 80,
@@ -2645,7 +2645,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                       <div
                         className="subtle alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                         style={
-                          Object {
+                          {
                             "WebkitLineClamp": 2,
                           }
                         }
@@ -2654,7 +2654,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                         <div
                           className="box relative"
                           style={
-                            Object {
+                            {
                               "display": "inline",
                             }
                           }
@@ -2686,7 +2686,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                       <div
                         className="box relative"
                         style={
-                          Object {
+                          {
                             "display": "inline",
                           }
                         }
@@ -2718,7 +2718,7 @@ exports[`TileData Tiledata is disabled 1`] = `
                   <div
                     className="checked borderSelected borderRadiusSm sizeSm check thickBorder"
                     style={
-                      Object {
+                      {
                         "backgroundColor": "var(--color-gray-roboflow-300)",
                         "borderColor": "var(--color-transparent)",
                       }
@@ -2789,7 +2789,7 @@ exports[`TileData renders 1`] = `
   <div
     className="baseTile dataVisualizationColor05"
     style={
-      Object {
+      {
         "borderColor": "#0081fe",
       }
     }
@@ -2809,7 +2809,7 @@ exports[`TileData renders 1`] = `
             <div
               className="Flex rowGap100 columnGap0 xsDirectionRow xsItemsCenter"
               style={
-                Object {
+                {
                   "minHeight": 24,
                 }
               }
@@ -2820,7 +2820,7 @@ exports[`TileData renders 1`] = `
                 <div
                   className="box"
                   style={
-                    Object {
+                    {
                       "maxWidth": 135,
                       "minHeight": "2em",
                       "minWidth": 80,
@@ -2830,7 +2830,7 @@ exports[`TileData renders 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 2,
                       }
                     }
@@ -2839,7 +2839,7 @@ exports[`TileData renders 1`] = `
                     <div
                       className="box relative"
                       style={
-                        Object {
+                        {
                           "display": "inline",
                         }
                       }
@@ -2871,7 +2871,7 @@ exports[`TileData renders 1`] = `
                   <div
                     className="box relative"
                     style={
-                      Object {
+                      {
                         "display": "inline",
                       }
                     }

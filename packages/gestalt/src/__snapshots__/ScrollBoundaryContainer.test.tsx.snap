@@ -4,7 +4,7 @@ exports[`ScrollBoundaryContainer ScrollBoundaryContainer correctly sets height a
 <div
   className="box overflowScroll paddingX0 paddingY0 relative"
   style={
-    Object {
+    {
       "height": 200,
       "width": undefined,
     }
@@ -20,7 +20,7 @@ exports[`ScrollBoundaryContainer renders 1`] = `
 <div
   className="box overflowAuto paddingX0 paddingY0 relative"
   style={
-    Object {
+    {
       "height": "100%",
       "width": undefined,
     }

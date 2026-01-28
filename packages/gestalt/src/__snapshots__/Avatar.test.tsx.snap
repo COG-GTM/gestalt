@@ -5,7 +5,7 @@ exports[`Avatar renders an outline 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": "",
       "outline": "1px solid rgb(255 255 255)",
       "width": "100%",
@@ -15,7 +15,7 @@ exports[`Avatar renders an outline 1`] = `
   <div
     className="box circle relative secondary"
     style={
-      Object {
+      {
         "borderRadius": undefined,
         "outline": undefined,
         "paddingBottom": "100%",
@@ -55,7 +55,7 @@ exports[`Avatar renders multi-byte character initial 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": "",
       "width": "100%",
     }
@@ -64,7 +64,7 @@ exports[`Avatar renders multi-byte character initial 1`] = `
   <div
     className="box circle relative secondary"
     style={
-      Object {
+      {
         "borderRadius": undefined,
         "outline": undefined,
         "paddingBottom": "100%",
@@ -104,7 +104,7 @@ exports[`Avatar renders the checkmark on verified default 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 48,
       "width": 48,
     }
@@ -113,7 +113,7 @@ exports[`Avatar renders the checkmark on verified default 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -125,7 +125,7 @@ exports[`Avatar renders the checkmark on verified default 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -149,7 +149,7 @@ exports[`Avatar renders the checkmark on verified default 1`] = `
   <div
     className="absolute box circle default"
     style={
-      Object {
+      {
         "bottom": "var(--space-0)",
         "height": 14,
         "minHeight": undefined,
@@ -181,7 +181,7 @@ exports[`Avatar renders the correct size - lg 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 64,
       "width": 64,
     }
@@ -190,7 +190,7 @@ exports[`Avatar renders the correct size - lg 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -202,7 +202,7 @@ exports[`Avatar renders the correct size - lg 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -231,7 +231,7 @@ exports[`Avatar renders the correct size - md 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 48,
       "width": 48,
     }
@@ -240,7 +240,7 @@ exports[`Avatar renders the correct size - md 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -252,7 +252,7 @@ exports[`Avatar renders the correct size - md 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -281,7 +281,7 @@ exports[`Avatar renders the correct size - sm 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 32,
       "width": 32,
     }
@@ -290,7 +290,7 @@ exports[`Avatar renders the correct size - sm 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -302,7 +302,7 @@ exports[`Avatar renders the correct size - sm 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -331,7 +331,7 @@ exports[`Avatar renders the correct size - xl 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 24,
       "width": 24,
     }
@@ -340,7 +340,7 @@ exports[`Avatar renders the correct size - xl 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -352,7 +352,7 @@ exports[`Avatar renders the correct size - xl 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -381,7 +381,7 @@ exports[`Avatar renders the correct size - xs 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": 24,
       "width": 24,
     }
@@ -390,7 +390,7 @@ exports[`Avatar renders the correct size - xs 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -402,7 +402,7 @@ exports[`Avatar renders the correct size - xs 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -431,7 +431,7 @@ exports[`Avatar renders the correct src 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": "",
       "width": "100%",
     }
@@ -440,7 +440,7 @@ exports[`Avatar renders the correct src 1`] = `
   <div
     className="Mask circle willChangeTransform"
     style={
-      Object {
+      {
         "height": undefined,
         "width": undefined,
       }
@@ -452,7 +452,7 @@ exports[`Avatar renders the correct src 1`] = `
       <div
         className="box relative"
         style={
-          Object {
+          {
             "backgroundColor": "var(--color-background-avatar-placeholder)",
             "paddingBottom": "100%",
           }
@@ -481,7 +481,7 @@ exports[`Avatar renders the verified icon 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": "",
       "width": "100%",
     }
@@ -490,7 +490,7 @@ exports[`Avatar renders the verified icon 1`] = `
   <div
     className="box circle relative secondary"
     style={
-      Object {
+      {
         "borderRadius": undefined,
         "outline": undefined,
         "paddingBottom": "100%",
@@ -525,7 +525,7 @@ exports[`Avatar renders the verified icon 1`] = `
   <div
     className="absolute box circle default"
     style={
-      Object {
+      {
         "bottom": "var(--space-0)",
         "height": "25%",
         "minHeight": 14,
@@ -557,7 +557,7 @@ exports[`Avatar renders with an empty name shows default icon 1`] = `
   className="box circle relative"
   data-test-id="gestalt-avatar-svg"
   style={
-    Object {
+    {
       "height": "",
       "width": "100%",
     }
@@ -566,7 +566,7 @@ exports[`Avatar renders with an empty name shows default icon 1`] = `
   <div
     className="box circle relative secondary"
     style={
-      Object {
+      {
         "borderRadius": undefined,
         "outline": undefined,
         "paddingBottom": "100%",

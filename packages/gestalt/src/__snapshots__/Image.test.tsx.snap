@@ -4,7 +4,7 @@ exports[`Image matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "paddingBottom": "100%",
     }
@@ -26,7 +26,7 @@ exports[`Image with crossorigin specified matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "paddingBottom": "100%",
     }
@@ -49,7 +49,7 @@ exports[`Image with decoding specified matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "paddingBottom": "100%",
     }
@@ -72,7 +72,7 @@ exports[`Image with fetchPriority specified matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "paddingBottom": "100%",
     }
@@ -94,7 +94,7 @@ exports[`Image with fit: contain and role matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "height": "100%",
       "paddingBottom": undefined,
@@ -111,7 +111,7 @@ exports[`Image with fit: contain and role matches snapshot 1`] = `
     role="presentation"
     src="foo.png"
     style={
-      Object {
+      {
         "objectFit": "contain",
       }
     }
@@ -128,7 +128,7 @@ exports[`Image with fit: contain matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "height": "100%",
       "paddingBottom": undefined,
@@ -144,7 +144,7 @@ exports[`Image with fit: contain matches snapshot 1`] = `
     onLoad={[Function]}
     src="foo.png"
     style={
-      Object {
+      {
         "objectFit": "contain",
       }
     }
@@ -161,7 +161,7 @@ exports[`Image with fit: cover matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "height": "100%",
       "paddingBottom": undefined,
@@ -177,7 +177,7 @@ exports[`Image with fit: cover matches snapshot 1`] = `
     onLoad={[Function]}
     src="foo.png"
     style={
-      Object {
+      {
         "objectFit": "cover",
       }
     }
@@ -194,7 +194,7 @@ exports[`Image with overlay matches snapshot 1`] = `
 <div
   className="box relative"
   style={
-    Object {
+    {
       "backgroundColor": "transparent",
       "paddingBottom": "100%",
     }

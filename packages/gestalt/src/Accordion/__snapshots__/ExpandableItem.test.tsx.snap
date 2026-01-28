@@ -47,7 +47,7 @@ exports[`AccordionExpandableItem renders correctly 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -55,7 +55,7 @@ exports[`AccordionExpandableItem renders correctly 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -121,7 +121,7 @@ exports[`AccordionExpandableItem renders correctly with badge 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -129,7 +129,7 @@ exports[`AccordionExpandableItem renders correctly with badge 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -141,7 +141,7 @@ exports[`AccordionExpandableItem renders correctly with badge 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -149,7 +149,7 @@ exports[`AccordionExpandableItem renders correctly with badge 1`] = `
                   <div
                     className="box relative"
                     style={
-                      Object {
+                      {
                         "top": "1px",
                       }
                     }
@@ -234,7 +234,7 @@ exports[`AccordionExpandableItem renders correctly with children 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -242,7 +242,7 @@ exports[`AccordionExpandableItem renders correctly with children 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -308,7 +308,7 @@ exports[`AccordionExpandableItem renders correctly with error 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -330,7 +330,7 @@ exports[`AccordionExpandableItem renders correctly with error 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -338,7 +338,7 @@ exports[`AccordionExpandableItem renders correctly with error 1`] = `
                   <div
                     className="error alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -404,7 +404,7 @@ exports[`AccordionExpandableItem renders correctly with icon 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -426,7 +426,7 @@ exports[`AccordionExpandableItem renders correctly with icon 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -434,7 +434,7 @@ exports[`AccordionExpandableItem renders correctly with icon 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -500,7 +500,7 @@ exports[`AccordionExpandableItem renders correctly with icon button 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -508,7 +508,7 @@ exports[`AccordionExpandableItem renders correctly with icon button 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -520,7 +520,7 @@ exports[`AccordionExpandableItem renders correctly with icon button 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -548,7 +548,7 @@ exports[`AccordionExpandableItem renders correctly with icon button 1`] = `
                       <div
                         className="pog roundingCircle lightGray"
                         style={
-                          Object {
+                          {
                             "height": 24,
                             "width": 24,
                           }
@@ -628,7 +628,7 @@ exports[`AccordionExpandableItem renders correctly with summary 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -636,7 +636,7 @@ exports[`AccordionExpandableItem renders correctly with summary 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -659,7 +659,7 @@ exports[`AccordionExpandableItem renders correctly with summary 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -674,7 +674,7 @@ exports[`AccordionExpandableItem renders correctly with summary 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -689,7 +689,7 @@ exports[`AccordionExpandableItem renders correctly with summary 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -755,7 +755,7 @@ exports[`AccordionExpandableItem renders correctly with when expanded 1`] = `
                 <div
                   className="FlexItem"
                   style={
-                    Object {
+                    {
                       "minWidth": 0,
                     }
                   }
@@ -763,7 +763,7 @@ exports[`AccordionExpandableItem renders correctly with when expanded 1`] = `
                   <div
                     className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                     style={
-                      Object {
+                      {
                         "WebkitLineClamp": 1,
                       }
                     }
@@ -779,7 +779,7 @@ exports[`AccordionExpandableItem renders correctly with when expanded 1`] = `
             className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
             id="uniqueTestID"
             style={
-              Object {
+              {
                 "maxHeight": 24,
               }
             }

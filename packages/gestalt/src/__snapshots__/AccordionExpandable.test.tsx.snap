@@ -50,7 +50,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -58,7 +58,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -81,7 +81,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -97,7 +97,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-0"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -170,7 +170,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -178,7 +178,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -201,7 +201,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -217,7 +217,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-1"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -290,7 +290,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -312,7 +312,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -320,7 +320,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="error alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -343,7 +343,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -359,7 +359,7 @@ exports[`Module Expandable renders correctly with multiple items 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-2"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -436,7 +436,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -444,7 +444,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -467,7 +467,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -482,7 +482,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -497,7 +497,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -513,7 +513,7 @@ exports[`Module Expandable renders correctly with one item 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-0"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -590,7 +590,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -598,7 +598,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -614,7 +614,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-0"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -692,7 +692,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -700,7 +700,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -723,7 +723,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -739,7 +739,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-1"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }
@@ -812,7 +812,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -834,7 +834,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                   <div
                     className="FlexItem"
                     style={
-                      Object {
+                      {
                         "minWidth": 0,
                       }
                     }
@@ -842,7 +842,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                     <div
                       className="error alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -865,7 +865,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
                     <div
                       className="default alignStart breakWord lineClamp Text fontSize200 fontWeightNormal"
                       style={
-                        Object {
+                        {
                           "WebkitLineClamp": 1,
                         }
                       }
@@ -881,7 +881,7 @@ exports[`renders correctly with multiple items with expandedId 1`] = `
               className="box paddingX100 paddingY100 xsDisplayFlex xsItemsCenter"
               id="uniqueTestID-2"
               style={
-                Object {
+                {
                   "maxHeight": 24,
                 }
               }

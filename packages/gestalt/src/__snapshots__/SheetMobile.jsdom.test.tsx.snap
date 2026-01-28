@@ -18,7 +18,7 @@ exports[`SheetMobile renders correctly auto size 1`] = `
       onAnimationEnd={[Function]}
       role="dialog"
       style={
-        Object {
+        {
           "width": "100%",
         }
       }
@@ -27,7 +27,7 @@ exports[`SheetMobile renders correctly auto size 1`] = `
       <div
         className="box relative xsDirectionColumn xsDisplayFlex"
         style={
-          Object {
+          {
             "width": "100%",
           }
         }
@@ -64,7 +64,7 @@ exports[`SheetMobile renders correctly auto size 1`] = `
                 <div
                   className="box rounding7 secondary"
                   style={
-                    Object {
+                    {
                       "height": 5,
                       "width": 37,
                     }
@@ -102,7 +102,7 @@ exports[`SheetMobile renders correctly auto size 1`] = `
                   <div
                     className="pog roundingCircle transparent"
                     style={
-                      Object {
+                      {
                         "height": 48,
                         "width": 48,
                       }
@@ -134,7 +134,7 @@ exports[`SheetMobile renders correctly auto size 1`] = `
                 <h1
                   className="Heading fontSize300 default alignStart breakWord lineClamp"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 2,
                     }
                   }
@@ -179,7 +179,7 @@ exports[`SheetMobile renders correctly default size 1`] = `
       onAnimationEnd={[Function]}
       role="dialog"
       style={
-        Object {
+        {
           "width": "100%",
         }
       }
@@ -188,7 +188,7 @@ exports[`SheetMobile renders correctly default size 1`] = `
       <div
         className="box relative xsDirectionColumn xsDisplayFlex"
         style={
-          Object {
+          {
             "width": "100%",
           }
         }
@@ -225,7 +225,7 @@ exports[`SheetMobile renders correctly default size 1`] = `
                 <div
                   className="box rounding7 secondary"
                   style={
-                    Object {
+                    {
                       "height": 5,
                       "width": 37,
                     }
@@ -263,7 +263,7 @@ exports[`SheetMobile renders correctly default size 1`] = `
                   <div
                     className="pog roundingCircle transparent"
                     style={
-                      Object {
+                      {
                         "height": 48,
                         "width": 48,
                       }
@@ -295,7 +295,7 @@ exports[`SheetMobile renders correctly default size 1`] = `
                 <h1
                   className="Heading fontSize300 default alignStart breakWord lineClamp"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 2,
                     }
                   }
@@ -339,7 +339,7 @@ exports[`SheetMobile renders correctly full size 1`] = `
       id=":r2:"
       role="dialog"
       style={
-        Object {
+        {
           "width": "100%",
         }
       }
@@ -348,7 +348,7 @@ exports[`SheetMobile renders correctly full size 1`] = `
       <div
         className="box relative xsDirectionColumn xsDisplayFlex"
         style={
-          Object {
+          {
             "width": "100%",
           }
         }
@@ -385,7 +385,7 @@ exports[`SheetMobile renders correctly full size 1`] = `
                   <div
                     className="pog roundingCircle transparent"
                     style={
-                      Object {
+                      {
                         "height": 48,
                         "width": 48,
                       }
@@ -417,7 +417,7 @@ exports[`SheetMobile renders correctly full size 1`] = `
                 <h1
                   className="Heading fontSize300 default alignStart breakWord lineClamp"
                   style={
-                    Object {
+                    {
                       "WebkitLineClamp": 2,
                     }
                   }

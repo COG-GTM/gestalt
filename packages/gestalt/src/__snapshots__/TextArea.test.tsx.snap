@@ -183,7 +183,7 @@ exports[`TextArea TextField with maxLength character counter 1`] = `
         <div
           className="absolute box"
           style={
-            Object {
+            {
               "visibility": "hidden",
             }
           }
@@ -203,7 +203,7 @@ exports[`TextArea TextField with maxLength character counter 1`] = `
             <div
               className="box"
               style={
-                Object {
+                {
                   "width": 16,
                 }
               }
@@ -215,7 +215,7 @@ exports[`TextArea TextField with maxLength character counter 1`] = `
             <div
               className="Flex rowGap0 columnGap0 justifyEnd xsDirectionRow"
               style={
-                Object {
+                {
                   "width": undefined,
                 }
               }
@@ -244,7 +244,7 @@ exports[`TextArea renders tags when supplied 1`] = `
   <div
     className="textArea base lg enabled normal textAreaWrapper"
     style={
-      Object {
+      {
         "maxHeight": 92,
         "minHeight": 92,
       }
@@ -257,7 +257,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         aria-disabled={false}
         className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
         style={
-          Object {
+          {
             "height": 32,
             "maxWidth": 300,
           }
@@ -266,7 +266,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         <div
           className="box marginEnd500 xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": "100%",
             }
           }
@@ -274,7 +274,7 @@ exports[`TextArea renders tags when supplied 1`] = `
           <span
             className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
             style={
-              Object {
+              {
                 "WebkitLineClamp": 1,
               }
             }
@@ -293,7 +293,7 @@ exports[`TextArea renders tags when supplied 1`] = `
               <div
                 className="box justifyCenter xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "marginTop": "1px",
                     "width": "100%",
                   }
@@ -325,7 +325,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         aria-disabled={false}
         className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
         style={
-          Object {
+          {
             "height": 32,
             "maxWidth": 300,
           }
@@ -334,7 +334,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         <div
           className="box marginEnd500 xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": "100%",
             }
           }
@@ -342,7 +342,7 @@ exports[`TextArea renders tags when supplied 1`] = `
           <span
             className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
             style={
-              Object {
+              {
                 "WebkitLineClamp": 1,
               }
             }
@@ -361,7 +361,7 @@ exports[`TextArea renders tags when supplied 1`] = `
               <div
                 className="box justifyCenter xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "marginTop": "1px",
                     "width": "100%",
                   }
@@ -393,7 +393,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         aria-disabled={false}
         className="box paddingX200 paddingY100 relative rounding2 secondary xsDisplayInlineBlock"
         style={
-          Object {
+          {
             "height": 32,
             "maxWidth": 300,
           }
@@ -402,7 +402,7 @@ exports[`TextArea renders tags when supplied 1`] = `
         <div
           className="box marginEnd500 xsDisplayFlex xsItemsCenter"
           style={
-            Object {
+            {
               "height": "100%",
             }
           }
@@ -410,7 +410,7 @@ exports[`TextArea renders tags when supplied 1`] = `
           <span
             className="default alignStart breakAll lineClamp Text fontSize200 fontWeightNormal"
             style={
-              Object {
+              {
                 "WebkitLineClamp": 1,
               }
             }
@@ -429,7 +429,7 @@ exports[`TextArea renders tags when supplied 1`] = `
               <div
                 className="box justifyCenter xsDisplayFlex xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "marginTop": "1px",
                     "width": "100%",
                   }
@@ -457,7 +457,7 @@ exports[`TextArea renders tags when supplied 1`] = `
     <div
       className="box flexGrow overflowHidden relative"
       style={
-        Object {
+        {
           "maxWidth": "100%",
         }
       }

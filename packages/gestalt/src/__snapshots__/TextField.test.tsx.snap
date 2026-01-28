@@ -221,7 +221,7 @@ exports[`TextField TextField with maxLength character counter 1`] = `
         <div
           className="absolute box"
           style={
-            Object {
+            {
               "visibility": "hidden",
             }
           }
@@ -241,7 +241,7 @@ exports[`TextField TextField with maxLength character counter 1`] = `
             <div
               className="box"
               style={
-                Object {
+                {
                   "width": 16,
                 }
               }
@@ -253,7 +253,7 @@ exports[`TextField TextField with maxLength character counter 1`] = `
             <div
               className="Flex rowGap0 columnGap0 justifyEnd xsDirectionRow"
               style={
-                Object {
+                {
                   "width": undefined,
                 }
               }
@@ -333,7 +333,7 @@ exports[`TextField TextField with tags 1`] = `
       <div
         className="box marginEnd100"
         style={
-          Object {
+          {
             "marginBottom": "2px",
           }
         }
@@ -342,7 +342,7 @@ exports[`TextField TextField with tags 1`] = `
           aria-disabled={false}
           className="box paddingX100 paddingYNaN relative rounding1 secondary xsDisplayInlineBlock"
           style={
-            Object {
+            {
               "height": 24,
               "maxWidth": 300,
             }
@@ -351,7 +351,7 @@ exports[`TextField TextField with tags 1`] = `
           <div
             className="box marginEnd500 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -359,7 +359,7 @@ exports[`TextField TextField with tags 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize100 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -378,7 +378,7 @@ exports[`TextField TextField with tags 1`] = `
                 <div
                   className="box justifyCenter xsDisplayFlex xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "marginTop": "1px",
                       "width": "100%",
                     }
@@ -406,7 +406,7 @@ exports[`TextField TextField with tags 1`] = `
       <div
         className="box marginEnd100"
         style={
-          Object {
+          {
             "marginBottom": "2px",
           }
         }
@@ -415,7 +415,7 @@ exports[`TextField TextField with tags 1`] = `
           aria-disabled={false}
           className="box paddingX100 paddingYNaN relative rounding1 secondary xsDisplayInlineBlock"
           style={
-            Object {
+            {
               "height": 24,
               "maxWidth": 300,
             }
@@ -424,7 +424,7 @@ exports[`TextField TextField with tags 1`] = `
           <div
             className="box marginEnd500 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -432,7 +432,7 @@ exports[`TextField TextField with tags 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize100 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -451,7 +451,7 @@ exports[`TextField TextField with tags 1`] = `
                 <div
                   className="box justifyCenter xsDisplayFlex xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "marginTop": "1px",
                       "width": "100%",
                     }
@@ -479,7 +479,7 @@ exports[`TextField TextField with tags 1`] = `
       <div
         className="box marginEnd100"
         style={
-          Object {
+          {
             "marginBottom": "2px",
           }
         }
@@ -488,7 +488,7 @@ exports[`TextField TextField with tags 1`] = `
           aria-disabled={false}
           className="box paddingX100 paddingYNaN relative rounding1 secondary xsDisplayInlineBlock"
           style={
-            Object {
+            {
               "height": 24,
               "maxWidth": 300,
             }
@@ -497,7 +497,7 @@ exports[`TextField TextField with tags 1`] = `
           <div
             className="box marginEnd500 xsDisplayFlex xsItemsCenter"
             style={
-              Object {
+              {
                 "height": "100%",
               }
             }
@@ -505,7 +505,7 @@ exports[`TextField TextField with tags 1`] = `
             <span
               className="default alignStart breakAll lineClamp Text fontSize100 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 1,
                 }
               }
@@ -524,7 +524,7 @@ exports[`TextField TextField with tags 1`] = `
                 <div
                   className="box justifyCenter xsDisplayFlex xsItemsCenter"
                   style={
-                    Object {
+                    {
                       "marginTop": "1px",
                       "width": "100%",
                     }
@@ -552,7 +552,7 @@ exports[`TextField TextField with tags 1`] = `
       <div
         className="box flexGrow marginEnd200 relative"
         style={
-          Object {
+          {
             "maxWidth": "100%",
           }
         }
