@@ -9,14 +9,14 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
       class="_gestalt"
     >
       <label
-        class="LTD kVc BG7"
+        class="OCs t0z COt"
         for="fake_id"
       >
         <div
-          class="u8x zI7 iyn Hsu"
+          class="aln nX8 KpK mfD"
         >
           <div
-            class="X8m zDA IZT tBJ dyH iFc dR0 swG"
+            class="AUd prL pvg n46 c3_ Z88 KhX vdn"
           >
             select
           </div>
@@ -29,19 +29,19 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
           class="react-datepicker__input-container"
         >
           <div
-            class="Jea KS5 XiG ujU xcv L4E zI7 iyn Hsu"
+            class="MJO Vzj aln nX8 KpK cbO n9D XCu wZG"
           >
             <div
-              class="ujU xcv L4E zI7 iyn Hsu"
+              class="aln nX8 KpK n9D XCu wZG"
             >
               <span>
                 <div
-                  class="XiG zI7 iyn Hsu"
+                  class="aln nX8 KpK cbO"
                 >
                   <input
                     aria-invalid="false"
                     autocomplete="off"
-                    class="D8X Hsu tBJ dyH iFc L4E mbr iyn fSK Et3 LJB oVz xD4 ybQ z-6"
+                    class="mq4 KpK n46 c3_ Z88 XCu Uci nX8 A69 D5U t3i F0s cM_ GlV wcS"
                     id="fake_id"
                     inputmode="none"
                     type="text"
@@ -54,18 +54,18 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
               class="calendarIcon"
             >
               <div
-                class="Jea KS5 NyI XiG zI7 iyn Hsu"
+                class="MJO Vzj aln nX8 KpK cbO iI4"
                 style="min-height: 48px;"
               >
                 <div
                   aria-disabled="false"
-                  class="S9z INd iyn"
+                  class="q6c u3N nX8"
                   role="button"
                   tabindex="-1"
                 >
                   <svg
                     aria-label="Open calendar"
-                    class="Uvi gUZ U9O kVc"
+                    class="paJ kVG Y5J t0z"
                     height="16"
                     role="img"
                     viewBox="0 0 24 24"
@@ -113,63 +113,63 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
       name="trap-focus"
     >
       <div
-        class="aQn _he Hsu _O1 mQ8 Rym QLY L4E I4V iJk"
+        class="Ppi w3J KpK u2t _5O ZMN bOb XCu z8J TWm"
       >
         <div
-          class="JJV MIw Rym QLY p6V ojN Cii UxA kOw Smz"
+          class="zyn TtV ZMN bOb bPr lQB IrQ xNW pE- Es-"
         />
         <div
           aria-label="Bottom sheet"
-          class="A2V XiG XbT _O1 CCY pZq D_U"
+          class="pze cbO Kz8 u2t gnh CsN owO"
           id=":r6:"
           role="dialog"
           style="width: 100%;"
           tabindex="-1"
         >
           <div
-            class="Jea XiG jzS zI7 iyn Hsu"
+            class="Gni Vzj aln nX8 KpK cbO"
             style="width: 100%;"
           >
             <div
-              class="Kzl XiG i1W xuU zI7 iyn Hsu"
+              class="PR5 P_c Tlr aln nX8 KpK cbO"
             >
               <div
-                class="hs0 mQ8 un8 C9i TB_"
+                class="BO3 _qL tO4 _5O ma7"
               >
                 <div
-                  class="u8x zI7 iyn Hsu"
+                  class="aln nX8 KpK mfD"
                 >
                   <div
                     aria-disabled="false"
                     aria-label="Grabber"
-                    class="S9z v_3 iyn e8F BG7"
+                    class="q6c d69 nX8 flC COt"
                     role="button"
                     tabindex="0"
                   >
                     <div
-                      class="haa v_3 zI7 iyn Hsu"
+                      class="O0O aln nX8 KpK d69"
                       style="height: 5px; width: 37px;"
                     />
                   </div>
                 </div>
               </div>
               <div
-                class="KS5 hs0 mQ8 un8 a1C qQp"
+                class="BO3 Jpv sHR MJO _5O ma7"
               >
                 <div
-                  class="ujU xuA"
+                  class="sMf wZG"
                 />
               </div>
             </div>
             <div
-              class="XbT _co lnZ ujU zI7 iyn Hsu"
+              class="Kz8 aln nX8 KpK rMF vVk wZG"
             >
               <div
-                class="KS5 jzS mQ8 un8 a1C qQp"
+                class="BO3 Jpv sHR Gni MJO _5O"
                 style="width: 100%;"
               >
                 <div
-                  class="xuA"
+                  class="sMf"
                 >
                   <div
                     class="_gestalt"
@@ -198,7 +198,7 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
                           >
                             <svg
                               aria-label="Navigate to previou month"
-                              class="Hn_ Uvi gUZ U9O kVc"
+                              class="R3l paJ kVG Y5J t0z"
                               height="16"
                               role="img"
                               viewBox="0 0 24 24"
@@ -220,7 +220,7 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
                           >
                             <svg
                               aria-label="Navigate to next month"
-                              class="Hn_ Uvi gUZ U9O kVc"
+                              class="R3l paJ kVG Y5J t0z"
                               height="16"
                               role="img"
                               viewBox="0 0 24 24"
@@ -793,29 +793,29 @@ exports[`DatePicker Mobile Datepicker renders 1`] = `
               </div>
             </div>
             <div
-              class="XiG xuU zI7 iyn Hsu"
+              class="P_c aln nX8 KpK cbO"
             >
               <div
-                class="Kzl i1W zI7 iyn Hsu"
+                class="PR5 Tlr aln nX8 KpK"
               >
                 <div
-                  class="KS5 jzS mQ8 un8 a1C qQp"
+                  class="BO3 Jpv sHR Gni MJO _5O"
                   style="width: 100%;"
                 >
                   <div
-                    class="xuA"
+                    class="sMf"
                   >
                     <button
                       aria-label="Dismiss date picker"
-                      class="RCK Hsu USg adn NTm KhY iyn oRi lnZ wsz"
+                      class="o53 KpK QFP Kar HH2 X4U nX8 AIq vVk Vx9"
                       tabindex="0"
                       type="button"
                     >
                       <div
-                        class="RCK Hsu USg adn NTm KhY iyn S9z F10 xD4 i1W V92 a_A hNT BG7 hDj _O1 KS5 mQ8 Tbt L4E"
+                        class="o53 KpK QFP Kar HH2 X4U nX8 q6c qwS cM_ PR5 sW3 NZ2 gUu COt SBL u2t MJO _5O hwK XCu"
                       >
                         <div
-                          class="X8m tg7 tBJ dyH iFc sAJ H2s"
+                          class="AUd _iY n46 c3_ Z88 agx mzD"
                         >
                           Close
                         </div>
