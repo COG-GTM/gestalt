@@ -8,7 +8,7 @@ exports[`<Toast /> Error Toast 1`] = `
   <div
     className="box errorBase paddingY300 rounding4"
     style={
-      Object {
+      {
         "minHeight": undefined,
         "paddingInlineEnd": "var(--rounding-400)",
         "paddingInlineStart": "var(--rounding-400)",
@@ -42,7 +42,7 @@ exports[`<Toast /> Error Toast 1`] = `
         <span
           className="inverse alignStart breakWord lineClamp Text fontSize300 fontWeightSemiBold"
           style={
-            Object {
+            {
               "WebkitLineClamp": 2,
             }
           }
@@ -63,7 +63,7 @@ exports[`<Toast /> Text + _dangerouslySetPrimaryAction 1`] = `
   <div
     className="box inverse paddingY300 rounding4"
     style={
-      Object {
+      {
         "minHeight": undefined,
         "paddingInlineEnd": "var(--rounding-400)",
         "paddingInlineStart": "var(--rounding-400)",
@@ -149,7 +149,7 @@ exports[`<Toast /> Text + Image + Button 1`] = `
   <div
     className="box inverse paddingY300 rounding4"
     style={
-      Object {
+      {
         "minHeight": undefined,
         "paddingInlineEnd": "var(--rounding-400)",
         "paddingInlineStart": "var(--rounding-400)",
@@ -170,7 +170,7 @@ exports[`<Toast /> Text + Image + Button 1`] = `
           <div
             className="Mask rounding2 willChangeTransform"
             style={
-              Object {
+              {
                 "height": 32,
                 "width": 32,
               }
@@ -179,7 +179,7 @@ exports[`<Toast /> Text + Image + Button 1`] = `
             <div
               className="box relative"
               style={
-                Object {
+                {
                   "backgroundColor": "transparent",
                   "paddingBottom": "100%",
                 }
@@ -273,7 +273,7 @@ exports[`<Toast /> Text + Image 1`] = `
   <div
     className="box inverse paddingY300 rounding4"
     style={
-      Object {
+      {
         "minHeight": undefined,
         "paddingInlineEnd": "var(--rounding-400)",
         "paddingInlineStart": "var(--rounding-400)",
@@ -294,7 +294,7 @@ exports[`<Toast /> Text + Image 1`] = `
           <div
             className="Mask rounding2 willChangeTransform"
             style={
-              Object {
+              {
                 "height": 32,
                 "width": 32,
               }
@@ -303,7 +303,7 @@ exports[`<Toast /> Text + Image 1`] = `
             <div
               className="box relative"
               style={
-                Object {
+                {
                   "backgroundColor": "transparent",
                   "paddingBottom": "100%",
                 }
@@ -368,7 +368,7 @@ exports[`<Toast /> Text Only 1`] = `
   <div
     className="box inverse paddingY300 rounding4"
     style={
-      Object {
+      {
         "minHeight": undefined,
         "paddingInlineEnd": "var(--rounding-400)",
         "paddingInlineStart": "var(--rounding-400)",
@@ -385,7 +385,7 @@ exports[`<Toast /> Text Only 1`] = `
         <span
           className="inverse alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
           style={
-            Object {
+            {
               "WebkitLineClamp": 2,
             }
           }

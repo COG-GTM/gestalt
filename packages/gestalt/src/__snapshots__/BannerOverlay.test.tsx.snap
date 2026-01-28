@@ -1,14 +1,14 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`BannerOverlay renders Text + Image + Button 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 348,
@@ -37,7 +37,7 @@ Array [
                 <div
                   className="Mask rounding2 willChangeTransform"
                   style={
-                    Object {
+                    {
                       "height": 32,
                       "width": 32,
                     }
@@ -46,7 +46,7 @@ Array [
                   <div
                     className="box relative"
                     style={
-                      Object {
+                      {
                         "backgroundColor": "transparent",
                         "paddingBottom": "100%",
                       }
@@ -129,7 +129,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 900,
@@ -152,7 +152,7 @@ Array [
             <div
               className="Mask rounding2 willChangeTransform"
               style={
-                Object {
+                {
                   "height": 32,
                   "width": 32,
                 }
@@ -161,7 +161,7 @@ Array [
               <div
                 className="box relative"
                 style={
-                  Object {
+                  {
                     "backgroundColor": "transparent",
                     "paddingBottom": "100%",
                   }
@@ -241,14 +241,14 @@ Array [
 `;
 
 exports[`BannerOverlay renders Text + Image 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 348,
@@ -277,7 +277,7 @@ Array [
                 <div
                   className="Mask rounding2 willChangeTransform"
                   style={
-                    Object {
+                    {
                       "height": 32,
                       "width": 32,
                     }
@@ -286,7 +286,7 @@ Array [
                   <div
                     className="box relative"
                     style={
-                      Object {
+                      {
                         "backgroundColor": "transparent",
                         "paddingBottom": "100%",
                       }
@@ -369,7 +369,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 900,
@@ -392,7 +392,7 @@ Array [
             <div
               className="Mask rounding2 willChangeTransform"
               style={
-                Object {
+                {
                   "height": 32,
                   "width": 32,
                 }
@@ -401,7 +401,7 @@ Array [
               <div
                 className="box relative"
                 style={
-                  Object {
+                  {
                     "backgroundColor": "transparent",
                     "paddingBottom": "100%",
                   }
@@ -481,14 +481,14 @@ Array [
 `;
 
 exports[`BannerOverlay renders Text only 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 348,
@@ -526,7 +526,7 @@ Array [
               <span
                 className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
                 style={
-                  Object {
+                  {
                     "WebkitLineClamp": 2,
                   }
                 }
@@ -552,7 +552,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 900,
@@ -579,7 +579,7 @@ Array [
             <span
               className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 2,
                 }
               }
@@ -607,14 +607,14 @@ Array [
 `;
 
 exports[`BannerOverlay renders in desktop device 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 348,
@@ -652,7 +652,7 @@ Array [
               <span
                 className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
                 style={
-                  Object {
+                  {
                     "WebkitLineClamp": 2,
                   }
                 }
@@ -678,7 +678,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 900,
@@ -705,7 +705,7 @@ Array [
             <span
               className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 2,
                 }
               }
@@ -733,14 +733,14 @@ Array [
 `;
 
 exports[`BannerOverlay renders in mobile device 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": 10,
           "left": "50%",
           "maxWidth": 348,
@@ -778,7 +778,7 @@ Array [
               <span
                 className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
                 style={
-                  Object {
+                  {
                     "WebkitLineClamp": 2,
                   }
                 }
@@ -804,7 +804,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": 10,
           "left": "50%",
           "maxWidth": 900,
@@ -831,7 +831,7 @@ Array [
             <span
               className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 2,
                 }
               }
@@ -859,14 +859,14 @@ Array [
 `;
 
 exports[`BannerOverlay renders in mobile device with reversed offset 1`] = `
-Array [
+[
   <div
     className="box smDisplayNone xsDisplayFlex"
   >
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow xsDirectionColumn"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 348,
@@ -904,7 +904,7 @@ Array [
               <span
                 className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
                 style={
-                  Object {
+                  {
                     "WebkitLineClamp": 2,
                   }
                 }
@@ -930,7 +930,7 @@ Array [
     <div
       className="box default fixed paddingX400 paddingY400 rounding4 shadow"
       style={
-        Object {
+        {
           "bottom": "unset",
           "left": "50%",
           "maxWidth": 900,
@@ -957,7 +957,7 @@ Array [
             <span
               className="default alignStart breakWord lineClamp Text fontSize300 fontWeightNormal"
               style={
-                Object {
+                {
                   "WebkitLineClamp": 2,
                 }
               }

@@ -25,7 +25,7 @@ exports[`TapAreaLink renders 1`] = `
   <div
     className="box relative"
     style={
-      Object {
+      {
         "display": "inline",
       }
     }
@@ -62,7 +62,7 @@ exports[`TapAreaLink renders disabled 1`] = `
   <div
     className="box relative"
     style={
-      Object {
+      {
         "display": "inline",
       }
     }

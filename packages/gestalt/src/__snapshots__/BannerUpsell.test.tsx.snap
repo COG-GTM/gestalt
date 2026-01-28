@@ -7,7 +7,7 @@ exports[`<BannerUpsell /> Basic BannerUpsell 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -45,7 +45,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -56,7 +56,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
       <div
         className="box flexNone marginBottom400 smMarginBottom0"
         style={
-          Object {
+          {
             "width": undefined,
           }
         }
@@ -64,7 +64,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
         <div
           className="Mask rounding0 willChangeTransform"
           style={
-            Object {
+            {
               "height": undefined,
               "width": undefined,
             }
@@ -105,7 +105,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
         <div
           className="box flexGrow justifyEnd smDisplayFlex smMarginEnd400 smPaddingY300"
           style={
-            Object {
+            {
               "width": "100%",
             }
           }
@@ -113,7 +113,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
           <form
             onSubmit={[Function]}
             style={
-              Object {
+              {
                 "width": "100%",
               }
             }
@@ -210,7 +210,7 @@ exports[`<BannerUpsell /> message + title + dismissButton + image + form 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -243,7 +243,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton + imag
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -254,7 +254,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton + imag
       <div
         className="box flexNone marginBottom400 smMarginBottom0"
         style={
-          Object {
+          {
             "width": undefined,
           }
         }
@@ -262,7 +262,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton + imag
         <div
           className="Mask rounding0 willChangeTransform"
           style={
-            Object {
+            {
               "height": undefined,
               "width": undefined,
             }
@@ -363,7 +363,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton + imag
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -396,7 +396,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton 1`] = 
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -484,7 +484,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + dismissButton 1`] = 
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -517,7 +517,7 @@ exports[`<BannerUpsell /> message + title + primaryAction + secondaryAction 1`] 
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -619,7 +619,7 @@ exports[`<BannerUpsell /> message + title + primaryAction with href 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -691,7 +691,7 @@ exports[`<BannerUpsell /> message + title + primaryAction without href 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -762,7 +762,7 @@ exports[`<BannerUpsell /> message + title 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }

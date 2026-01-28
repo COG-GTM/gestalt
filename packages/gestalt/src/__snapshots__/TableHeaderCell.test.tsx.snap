@@ -5,7 +5,7 @@ exports[`renders correctly 1`] = `
   className="th"
   scope="col"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }
@@ -22,7 +22,7 @@ exports[`renders correctly with props 1`] = `
   rowSpan={2}
   scope="row"
   style={
-    Object {
+    {
       "left": undefined,
       "right": undefined,
     }

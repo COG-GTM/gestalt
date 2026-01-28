@@ -45,7 +45,7 @@ exports[`Fieldset renders 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }
@@ -102,7 +102,7 @@ exports[`Fieldset renders 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }
@@ -175,7 +175,7 @@ exports[`Fieldset renders a visually hidden legend 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }
@@ -232,7 +232,7 @@ exports[`Fieldset renders a visually hidden legend 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }
@@ -306,7 +306,7 @@ exports[`Fieldset renders with errorMessage 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }
@@ -363,7 +363,7 @@ exports[`Fieldset renders with errorMessage 1`] = `
       <div
         className="box xsDisplayBlock"
         style={
-          Object {
+          {
             "marginTop": "2px",
           }
         }

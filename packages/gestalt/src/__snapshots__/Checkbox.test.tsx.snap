@@ -33,7 +33,7 @@ exports[`Checkbox 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "2px",
         }
       }
@@ -107,7 +107,7 @@ exports[`Checkbox checked 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "2px",
         }
       }
@@ -181,7 +181,7 @@ exports[`Checkbox disabled & checked 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }
@@ -241,7 +241,7 @@ exports[`Checkbox disabled 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }
@@ -315,7 +315,7 @@ exports[`Checkbox indeterminate 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "2px",
         }
       }
@@ -375,7 +375,7 @@ exports[`Checkbox small 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }
@@ -441,7 +441,7 @@ exports[`Checkbox with an image 1`] = `
         <div
           className="box relative"
           style={
-            Object {
+            {
               "backgroundColor": "transparent",
               "paddingBottom": "100%",
             }
@@ -462,7 +462,7 @@ exports[`Checkbox with an image 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }
@@ -522,7 +522,7 @@ exports[`Checkbox with error 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }
@@ -632,7 +632,7 @@ exports[`Checkbox with helperText 1`] = `
     <div
       className="box xsDisplayBlock"
       style={
-        Object {
+        {
           "marginTop": "-1px",
         }
       }

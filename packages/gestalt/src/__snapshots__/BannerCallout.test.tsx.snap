@@ -7,7 +7,7 @@ exports[`<BannerCallout /> Error BannerCallout 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -35,7 +35,7 @@ exports[`<BannerCallout /> Error BannerCallout 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -62,7 +62,7 @@ exports[`<BannerCallout /> Info BannerCallout 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -90,7 +90,7 @@ exports[`<BannerCallout /> Info BannerCallout 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -117,7 +117,7 @@ exports[`<BannerCallout /> Warning BannerCallout 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -145,7 +145,7 @@ exports[`<BannerCallout /> Warning BannerCallout 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -172,7 +172,7 @@ exports[`<BannerCallout /> bannercallout with rich text message 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -200,7 +200,7 @@ exports[`<BannerCallout /> bannercallout with rich text message 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -322,7 +322,7 @@ exports[`<BannerCallout /> bannercallout with rich text message 1`] = `
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -355,7 +355,7 @@ exports[`<BannerCallout /> message + title + primaryAction + dismissButton 1`] =
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -383,7 +383,7 @@ exports[`<BannerCallout /> message + title + primaryAction + dismissButton 1`] =
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -469,7 +469,7 @@ exports[`<BannerCallout /> message + title + primaryAction + dismissButton 1`] =
         <div
           className="pog roundingCircle transparent"
           style={
-            Object {
+            {
               "height": 48,
               "width": 48,
             }
@@ -502,7 +502,7 @@ exports[`<BannerCallout /> message + title + primaryAction + secondaryAction 1`]
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -530,7 +530,7 @@ exports[`<BannerCallout /> message + title + primaryAction + secondaryAction 1`]
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -630,7 +630,7 @@ exports[`<BannerCallout /> message + title + primaryAction with href 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -658,7 +658,7 @@ exports[`<BannerCallout /> message + title + primaryAction with href 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -728,7 +728,7 @@ exports[`<BannerCallout /> message + title + primaryAction without href 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -756,7 +756,7 @@ exports[`<BannerCallout /> message + title + primaryAction without href 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }
@@ -825,7 +825,7 @@ exports[`<BannerCallout /> message + title 1`] = `
   <div
     className="box flexWrap smDisplayFlex smMarginBottomN300 smMarginTopN300"
     style={
-      Object {
+      {
         "width": "100%",
       }
     }
@@ -853,7 +853,7 @@ exports[`<BannerCallout /> message + title 1`] = `
       <div
         className="box marginBottomAuto marginTopAuto paddingX600"
         style={
-          Object {
+          {
             "maxWidth": 648,
           }
         }

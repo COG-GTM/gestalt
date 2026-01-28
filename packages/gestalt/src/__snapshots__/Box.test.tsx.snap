@@ -22,7 +22,7 @@ exports[`Box dangerouslySetInlineStyle 1`] = `
 <div
   className="box"
   style={
-    Object {
+    {
       "width": 100,
     }
   }
@@ -111,7 +111,7 @@ exports[`Box has correct zIndex 1`] = `
 <div
   className="box"
   style={
-    Object {
+    {
       "zIndex": 100,
     }
   }

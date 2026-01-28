@@ -4,7 +4,7 @@ exports[`renders correctly with drawer 1`] = `
 <div
   className="box overflowAuto"
   style={
-    Object {
+    {
       "maxHeight": undefined,
     }
   }
@@ -16,7 +16,7 @@ exports[`renders correctly with drawer 1`] = `
     <caption
       className="absolute box overflowHidden"
       style={
-        Object {
+        {
           "clip": "rect(1px, 1px, 1px, 1px)",
           "height": 1,
           "whiteSpace": "nowrap",
@@ -36,7 +36,7 @@ exports[`renders correctly with drawer 1`] = `
           className="th"
           scope="col"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -52,7 +52,7 @@ exports[`renders correctly with drawer 1`] = `
           className="th"
           scope="col"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -68,7 +68,7 @@ exports[`renders correctly with drawer 1`] = `
           className="th"
           scope="col"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -84,7 +84,7 @@ exports[`renders correctly with drawer 1`] = `
           className="th"
           scope="col"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -108,7 +108,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -123,7 +123,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -138,7 +138,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -153,7 +153,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -179,7 +179,7 @@ exports[`renders correctly with drawer 1`] = `
             <div
               className="box mdDirectionRow paddingX400 paddingY400 recommendationWeak rounding4 smPaddingY400 xsDirectionColumn xsDisplayFlex xsItemsCenter"
               style={
-                Object {
+                {
                   "width": "100%",
                 }
               }
@@ -187,7 +187,7 @@ exports[`renders correctly with drawer 1`] = `
               <div
                 className="Flex rowGap400 columnGap0 flexGrow mdItemsCenter xsDirectionRow xsItemsStart"
                 style={
-                  Object {
+                  {
                     "width": "100%",
                   }
                 }
@@ -215,7 +215,7 @@ exports[`renders correctly with drawer 1`] = `
                   <div
                     className="box"
                     style={
-                      Object {
+                      {
                         "marginTop": "-1px",
                       }
                     }
@@ -243,7 +243,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -258,7 +258,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -273,7 +273,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }
@@ -288,7 +288,7 @@ exports[`renders correctly with drawer 1`] = `
         <td
           className="td"
           style={
-            Object {
+            {
               "left": undefined,
               "right": undefined,
             }

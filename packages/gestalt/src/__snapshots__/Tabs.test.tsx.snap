@@ -36,7 +36,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -45,7 +45,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -53,7 +53,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -72,7 +72,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
             <div
               className="absolute box"
               style={
-                Object {
+                {
                   "bottom": -3,
                   "left": undefined,
                   "right": undefined,
@@ -83,7 +83,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
               <div
                 className="box selected"
                 style={
-                  Object {
+                  {
                     "borderRadius": 1.5,
                     "height": 3,
                     "width": "100%",
@@ -127,7 +127,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -136,7 +136,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -144,7 +144,7 @@ exports[`<Tabs /> matches snapshot for size lg 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -204,7 +204,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -213,7 +213,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -221,7 +221,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -240,7 +240,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
             <div
               className="absolute box"
               style={
-                Object {
+                {
                   "bottom": -3,
                   "left": undefined,
                   "right": undefined,
@@ -251,7 +251,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
               <div
                 className="box selected"
                 style={
-                  Object {
+                  {
                     "borderRadius": 1.5,
                     "height": 3,
                     "width": "100%",
@@ -295,7 +295,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -304,7 +304,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -312,7 +312,7 @@ exports[`<Tabs /> matches snapshot with default props 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -372,7 +372,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -381,7 +381,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -389,7 +389,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -417,7 +417,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
             <div
               className="absolute box"
               style={
-                Object {
+                {
                   "bottom": -3,
                   "left": undefined,
                   "right": undefined,
@@ -428,7 +428,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
               <div
                 className="box selected"
                 style={
-                  Object {
+                  {
                     "borderRadius": 1.5,
                     "height": 3,
                     "width": "100%",
@@ -472,7 +472,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -481,7 +481,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -489,7 +489,7 @@ exports[`<Tabs /> matches snapshot with dot indicators 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -558,7 +558,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -567,7 +567,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -575,7 +575,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }
@@ -594,7 +594,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
             <div
               className="absolute box"
               style={
-                Object {
+                {
                   "bottom": -3,
                   "left": undefined,
                   "right": undefined,
@@ -605,7 +605,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
               <div
                 className="box selected"
                 style={
-                  Object {
+                  {
                     "borderRadius": 1.5,
                     "height": 3,
                     "width": "100%",
@@ -649,7 +649,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
           <div
             className="box paddingX200 paddingY200 relative rounding2 userSelectNone"
             style={
-              Object {
+              {
                 "backgroundColor": "var(--color-background-tabs-default-base)",
                 "height": undefined,
               }
@@ -658,7 +658,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
             <div
               className="box paddingXNaN"
               style={
-                Object {
+                {
                   "height": "100%",
                 }
               }
@@ -666,7 +666,7 @@ exports[`<Tabs /> matches snapshot with wrap 1`] = `
               <div
                 className="Flex rowGap200 columnGap0 justifyCenter xsDirectionRow xsItemsCenter"
                 style={
-                  Object {
+                  {
                     "height": undefined,
                   }
                 }

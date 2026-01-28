@@ -11,7 +11,7 @@ exports[`SegmentedControl renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": "25%",
       }
     }
@@ -29,7 +29,7 @@ exports[`SegmentedControl renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": "25%",
       }
     }
@@ -47,7 +47,7 @@ exports[`SegmentedControl renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": "25%",
       }
     }
@@ -65,7 +65,7 @@ exports[`SegmentedControl renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": "25%",
       }
     }
@@ -91,7 +91,7 @@ exports[`SegmentedControl with responsive widths renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": undefined,
       }
     }
@@ -109,7 +109,7 @@ exports[`SegmentedControl with responsive widths renders 1`] = `
     onClick={[Function]}
     role="tab"
     style={
-      Object {
+      {
         "width": undefined,
       }
     }

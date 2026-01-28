@@ -16,7 +16,7 @@ exports[`Heading lineClamp adds a title when the children are text only 1`] = `
 <h1
   className="Heading fontSize700 default alignStart breakWord lineClamp"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }

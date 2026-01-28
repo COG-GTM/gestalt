@@ -4,7 +4,7 @@ exports[`Mask has the correct width 1`] = `
 <div
   className="Mask rounding0 willChangeTransform"
   style={
-    Object {
+    {
       "height": undefined,
       "width": 400,
     }
@@ -21,7 +21,7 @@ exports[`Mask renders 1`] = `
 <div
   className="Mask rounding0 willChangeTransform"
   style={
-    Object {
+    {
       "height": undefined,
       "width": undefined,
     }

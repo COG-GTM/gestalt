@@ -10,7 +10,7 @@ exports[`TextUI lineClamp should add a title when the children are text only 1`]
 <div
   className="default alignStart breakWord lineClamp Text fontWeightSemiBold fontSize300"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }
@@ -24,7 +24,7 @@ exports[`TextUI lineClamp should not add a title when the children are objects 1
 <div
   className="default alignStart breakWord lineClamp Text fontWeightSemiBold fontSize300"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }

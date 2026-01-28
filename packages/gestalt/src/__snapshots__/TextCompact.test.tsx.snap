@@ -16,7 +16,7 @@ exports[`TextCompact lineClamp should add a title when the children are text onl
 <div
   className="default alignStart breakWord lineClamp Text fontSize100 fontWeightNormal"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }
@@ -30,7 +30,7 @@ exports[`TextCompact lineClamp should not add a title when the children are obje
 <div
   className="default alignStart breakWord lineClamp Text fontSize100 fontWeightNormal"
   style={
-    Object {
+    {
       "WebkitLineClamp": 1,
     }
   }
