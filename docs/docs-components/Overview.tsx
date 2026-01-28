@@ -32,7 +32,7 @@ const categoryOrder: ReadonlyArray<ComponentCategory> = [
   'Utilities',
 ];
 
-type CategoryOrderType = typeof categoryOrder[number];
+type CategoryOrderType = (typeof categoryOrder)[number];
 type ComponentsByCategory = { [K in CategoryOrderType]: ReadonlyArray<PlatformData> };
 
 const headerCopyByPlatform = {

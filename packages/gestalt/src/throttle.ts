@@ -21,10 +21,13 @@ export default function throttle(
     if (last !== undefined && now - last < threshhold) {
       clearTimeout(deferTimer);
       // @ts-expect-error - TS2322 - Type 'Timeout' is not assignable to type 'number'.
-      deferTimer = setTimeout(() => {
-        last = now;
-        fn(...args);
-      }, threshhold - (now - (last ?? 0)));
+      deferTimer = setTimeout(
+        () => {
+          last = now;
+          fn(...args);
+        },
+        threshhold - (now - (last ?? 0)),
+      );
     } else {
       last = now;
       fn(...args);

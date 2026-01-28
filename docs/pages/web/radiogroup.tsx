@@ -24,7 +24,7 @@ import withHelperTextExample from '../../examples/radiogroup/withHelperTextExamp
 import withImageExample from '../../examples/radiogroup/withImageExample';
 
 const DOC_NAMES = ['RadioGroup', 'RadioGroupButton'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function DocsPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

@@ -24,7 +24,7 @@ import singleTextField from '../../examples/bannerupsell/singleTextField';
 import useForMarketing from '../../examples/bannerupsell/useForMarketing';
 
 const DOC_NAMES = ['BannerUpsell', 'BannerUpsellForm'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function DocsPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   return (

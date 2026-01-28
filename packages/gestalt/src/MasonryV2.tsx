@@ -917,8 +917,8 @@ function Masonry<T>(
               typeof columnSpanConfig === 'object'
                 ? undefined // we can't set a width for server rendered flexible items
                 : typeof columnSpanConfig === 'number' && columnWidth != null && gutter != null
-                ? columnWidth * columnSpanConfig + gutter * (columnSpanConfig - 1)
-                : columnWidth,
+                  ? columnWidth * columnSpanConfig + gutter * (columnSpanConfig - 1)
+                  : columnWidth,
           };
 
       if (!position) {

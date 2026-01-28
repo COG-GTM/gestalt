@@ -34,7 +34,7 @@ export function useDocsExperiments(): Record<string, Experiment> {
   const { experiments } = useAppContext();
 
   return buildExperimentsObj(
-    !experiments ? [] : enabledExperiments[experiments as ExperimentKey] ?? [],
+    !experiments ? [] : (enabledExperiments[experiments as ExperimentKey] ?? []),
   );
 }
 

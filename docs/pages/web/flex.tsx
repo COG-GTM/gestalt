@@ -17,7 +17,7 @@ import menu from '../../examples/flex/menu';
 import overflowing from '../../examples/flex/overflowing';
 
 const DOC_NAMES = ['Flex', 'FlexItem'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 const ignoredProps = ['smAlignItems', 'mdAlignItems', 'lgAlignItems'];
 

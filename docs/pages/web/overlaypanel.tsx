@@ -19,7 +19,7 @@ import sizesExample from '../../examples/overlaypanel/sizesExample';
 import subheadingExample from '../../examples/overlaypanel/subHeadingExample';
 
 const DOC_NAMES = ['OverlayPanel', 'DismissingElement'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function SheetPage({ generatedDocGen }: { generatedDocGen: GeneratedDocGen }) {
   const PREVIEW_HEIGHT = 800;

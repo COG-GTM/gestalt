@@ -15,7 +15,7 @@ import topAlignWithContetnTitle from '../../examples/tableofcontents/topAlignWit
 import withHeaderExample from '../../examples/tableofcontents/withHeaderExample';
 
 const DOC_NAMES = ['TableOfContents', 'TableOfContentsItem'] as const;
-type GeneratedDocGen = MultipleDocGenType<typeof DOC_NAMES[number]>;
+type GeneratedDocGen = MultipleDocGenType<(typeof DOC_NAMES)[number]>;
 
 export default function TableOfContentsPage({
   generatedDocGen,
