@@ -1,5 +1,5 @@
-// eslint-disable-next-line import/no-relative-packages
-import { acornInjectPlugins, plugins } from '../gestalt-core/build';
+// eslint-disable-next-line import/no-relative-packages, import/extensions
+import { plugins } from '../gestalt-core/build.js';
 
 const rollupConfig = {
   input: 'src/index.ts',
@@ -31,16 +31,15 @@ const rollupConfig = {
       sourcemap: true,
     },
   ],
-  external: [
-    'react',
-    'classnames/bind',
-    'classnames',
-    'react-dom',
-    'react/jsx-runtime',
-    'react-dom/client',
-  ],
-  acornInjectPlugins,
-  plugins: plugins('gestalt'),
+    external: [
+      'react',
+      'classnames/bind',
+      'classnames',
+      'react-dom',
+      'react/jsx-runtime',
+      'react-dom/client',
+    ],
+    plugins: plugins('gestalt'),
 };
 
 export default rollupConfig;

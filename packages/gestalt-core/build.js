@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, extname, relative } from 'path';
+import { fileURLToPath } from 'url';
 import babel from '@rollup/plugin-babel';
 import commonjs from '@rollup/plugin-commonjs';
 import json from '@rollup/plugin-json';
@@ -12,7 +13,13 @@ import postcss from 'postcss';
 import postcssModules from 'postcss-modules';
 import postcssPresetEnv from 'postcss-preset-env';
 import { parseString } from 'xml2js';
-import classnameBuilder from './lib/classnameBuilder';
+// eslint-disable-next-line import/extensions
+import classnameBuilder from './lib/classnameBuilder.js';
+
+// eslint-disable-next-line no-underscore-dangle
+const __filename = fileURLToPath(import.meta.url);
+// eslint-disable-next-line no-underscore-dangle
+const __dirname = dirname(__filename);
 
 const svgPath = () => ({
   name: 'svgPath',

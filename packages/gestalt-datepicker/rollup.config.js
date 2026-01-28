@@ -1,5 +1,5 @@
-// eslint-disable-next-line import/no-relative-packages
-import { acornInjectPlugins, plugins } from '../gestalt-core/build';
+// eslint-disable-next-line import/no-relative-packages, import/extensions
+import { plugins } from '../gestalt-core/build.js';
 
 const rollupConfig = {
   input: 'src/index.ts',
@@ -33,19 +33,18 @@ const rollupConfig = {
       sourcemap: true,
     },
   ],
-  external: [
-    'react',
-    'react',
-    'react/jsx-runtime',
-    'react-dom/client',
-    'classnames/bind',
-    'classnames',
-    'react-dom',
-    'react-datepicker',
-    'gestalt',
-  ],
-  acornInjectPlugins,
-  plugins: plugins('gestalt-datepicker'),
+    external: [
+      'react',
+      'react',
+      'react/jsx-runtime',
+      'react-dom/client',
+      'classnames/bind',
+      'classnames',
+      'react-dom',
+      'react-datepicker',
+      'gestalt',
+    ],
+    plugins: plugins('gestalt-datepicker'),
 };
 
 export default rollupConfig;
